@@ -22,3 +22,10 @@ https://mrosseel.github.io/variable-star-discoveries/txcar2019/posts/txcar2019/
 ## TX Car 2019
 https://mrosseel.github.io/variable-star-discoveries/hopup2018-2019/posts/hopup2018-2019/
 
+
+## Second series, batch 2 (RMH-HMB-181 to 192), 2026
+https://mrosseel.github.io/variable-star-discoveries/batch2/
+
+Built with Hugo 0.167 from the `disks` project (`site_build/site/vsx`,
+`config-github.toml`). Each series folder in this repository is a
+self-contained Hugo build; the older folders are frozen and are not rebuilt.

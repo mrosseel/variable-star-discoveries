@@ -1,0 +1,122 @@
+[
+  {
+    "field": "AXCen",
+    "run": "AXCen-2013-2019",
+    "title": "AX Cen 2013-2019 candidates",
+    "slug": "axcen-2",
+    "candidate_count": 1,
+    "stars": [
+      "5347203742029660416"
+    ],
+    "source": "site_build/site/vsx/content/posts/axcen-2/axcen-2.md",
+    "public": "site_build/public/posts/axcen-2/axcen-2/index.html"
+  },
+  {
+    "field": "AXCen",
+    "run": "AXCen-2021-2022",
+    "title": "AX Cen 2021-2022 candidates",
+    "slug": "axcen-3",
+    "candidate_count": 3,
+    "stars": [
+      "5347025513751305472",
+      "5347203742029660416",
+      "5347209411386993792"
+    ],
+    "source": "site_build/site/vsx/content/posts/axcen-3/axcen-3.md",
+    "public": "site_build/public/posts/axcen-3/axcen-3/index.html"
+  },
+  {
+    "field": "CVAra",
+    "run": "2020-2021",
+    "title": "CV Ara 2020-2021 candidates",
+    "slug": "cvara-2",
+    "candidate_count": 1,
+    "stars": [
+      "5913717315706856320"
+    ],
+    "source": "site_build/site/vsx/content/posts/cvara-2/cvara-2.md",
+    "public": "site_build/public/posts/cvara-2/cvara-2/index.html"
+  },
+  {
+    "field": "FUVir",
+    "run": "2022",
+    "title": "FU Vir 2022 candidates",
+    "slug": "fuvir",
+    "candidate_count": 0,
+    "stars": [],
+    "source": "site_build/site/vsx/content/posts/fuvir/fuvir.md",
+    "public": "site_build/public/posts/fuvir/fuvir/index.html"
+  },
+  {
+    "field": "GSHya",
+    "run": "2019-2021",
+    "title": "GS Hya 2019-2021 candidates",
+    "slug": "gshya",
+    "candidate_count": 1,
+    "stars": [
+      "6271196274194439936"
+    ],
+    "source": "site_build/site/vsx/content/posts/gshya/gshya.md",
+    "public": "site_build/public/posts/gshya/gshya/index.html"
+  },
+  {
+    "field": "HVPav",
+    "run": "2019-2021",
+    "title": "HV Pav 2019-2021 candidates",
+    "slug": "hvpav-2",
+    "candidate_count": 1,
+    "stars": [
+      "6471813642539036928"
+    ],
+    "source": "site_build/site/vsx/content/posts/hvpav-2/hvpav-2.md",
+    "public": "site_build/public/posts/hvpav-2/hvpav-2/index.html"
+  },
+  {
+    "field": "TXCar",
+    "run": "txcar-2021-2022",
+    "title": "TX Car 2021-2022 candidates",
+    "slug": "txcar-2",
+    "candidate_count": 21,
+    "stars": [
+      "5338378443256889216",
+      "5338574328136835840",
+      "5338584223742285568",
+      "5338587827164839552",
+      "5338684863411723520",
+      "5338685722405223296",
+      "5338691391761919360",
+      "5338697576515423872",
+      "5338697851393153152",
+      "5338742690841117568",
+      "5338743927791689088",
+      "5338757018853318784",
+      "5338761623058270976",
+      "5338779661915232512",
+      "5338785228193367296",
+      "5338785365632194944",
+      "5338788732887067904",
+      "5338792890415688064",
+      "5338802511142805376",
+      "5338883565754285056",
+      "5338884871424414848"
+    ],
+    "source": "site_build/site/vsx/content/posts/txcar-2/txcar-2.md",
+    "public": "site_build/public/posts/txcar-2/txcar-2/index.html"
+  },
+  {
+    "field": "V3721Oph",
+    "run": "2018-2019-2020",
+    "title": "V3721 Oph 2018-2020 candidates",
+    "slug": "v3721oph-2",
+    "candidate_count": 5,
+    "stars": [
+      "4477856216181038336",
+      "4477859995751964416",
+      "4477892083444444544",
+      "4477979327126092160",
+      "4478273205966098816"
+    ],
+    "source": "site_build/site/vsx/content/posts/v3721oph-2/v3721oph-2.md",
+    "public": "site_build/public/posts/v3721oph-2/v3721oph-2/index.html"
+  }
+]

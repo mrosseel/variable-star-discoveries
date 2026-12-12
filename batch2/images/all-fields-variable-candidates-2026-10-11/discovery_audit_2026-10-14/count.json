@@ -1,0 +1,14 @@
+{
+  "policy_version": 1,
+  "scope": "additional discoveries from the all-fields shortlist relative to original Hugo reports",
+  "entries": 33,
+  "distinct_sources": 32,
+  "previously_reported_here": 10,
+  "additional_identities": 22,
+  "established_additional_discoveries": 1,
+  "additional_not_yet_established": 21,
+  "discovery_ids": [
+    "5913717315706856320"
+  ],
+  "note": "Evidence-supported count under the recorded policy, not a survey false-discovery-rate estimate or VSX acceptance. Unresolved does not mean nonvariable."
+}

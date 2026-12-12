@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "status": "complete",
+  "stage": "Hugo result post",
+  "forced": "forced_v3",
+  "tag": "v3",
+  "created": "2026-10-20T10:55:18.337409+00:00",
+  "output": {
+    "path": "/home/mike/dev/amateur_astro/disks/site_build/site/vsx/content/posts/cvara2020-2021/cvara2020-2021.md",
+    "size": 5077,
+    "mtime_ns": 1792493718236841456,
+    "sha256": "fea87fe6a32d8057b520d5a89f2d52823ee229f58797c5f41096b1fb8b468ade"
+  },
+  "inputs": [
+    {
+      "path": "/home/mike/dev/amateur_astro/disks/data/josch/variables/cvara_export/cvara_post.npz",
+      "size": 283075,
+      "mtime_ns": 1792493214820903537,
+      "sha256": "4bf1a913a15ece180a570f96ac0e4155ad1f82649e5dcd3675961e7828eab2ea"
+    },
+    {
+      "path": "/home/mike/dev/amateur_astro/disks/data/josch/variables/cvara_export/cvara_post.json",
+      "size": 806,
+      "mtime_ns": 1792493214841903986,
+      "sha256": "bda9b328571c47243fddbf13cc2d3d7b98f9c68a442bbd3970d1a889984e2537"
+    },
+    {
+      "path": "/home/mike/dev/amateur_astro/disks/data/josch/variables/evidence/evidence.json",
+      "size": 23681,
+      "mtime_ns": 1792493687122431344,
+      "sha256": "68831af987caeb01aac9d1082ece9b50e9e555d91bd5fc6dc0ba8d26f84d702f"
+    }
+  ],
+  "settings": {},
+  "code": [
+    {
+      "path": "/home/mike/dev/amateur_astro/disks/pipeline.py",
+      "size": 6932,
+      "mtime_ns": 1791613057398675787,
+      "sha256": "45924f6111d0ea626013a9369de93713b3ec2b5921b8e907a2b3261c40c10dae"
+    },
+    {
+      "path": "/home/mike/dev/amateur_astro/disks/hugo_cvara.py",
+      "size": 13812,
+      "mtime_ns": 1792493679259077476,
+      "sha256": "b236edf469cf72ec0ecff7b69a357b55d9b83ed06108331a8c41bbbf6402b61c"
+    },
+    {
+      "path": "/home/mike/dev/amateur_astro/disks/hugo_results.py",
+      "size": 27693,
+      "mtime_ns": 1792493640164928359,
+      "sha256": "0823503a9b1dab6bd100b8e6fdae80c9887eeb6eca40c8cb4098b44347e20b1e"
+    },
+    {
+      "path": "/home/mike/dev/amateur_astro/disks/evidence.py",
+      "size": 25735,
+      "mtime_ns": 1792493327319312173,
+      "sha256": "616fd0c1e1d5f303ae23825de1fa942c8aab85302a68e211d4288eae4c488d4d"
+    },
+    {
+      "path": "/home/mike/dev/amateur_astro/disks/names.py",
+      "size": 1272,
+      "mtime_ns": 1791613573427394530,
+      "sha256": "01aa7791bf719b3d341ec984f1e22eba0c463d62999d2d22276c3868759ac1ce"
+    }
+  ]
+}

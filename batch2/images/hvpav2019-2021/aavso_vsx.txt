@@ -1,0 +1,3 @@
+# resultdir: /home/mike/dev/amateur_astro/disks/data/josch/hugo/hvpav2019-2021/, vastdir: forced photometry HVPav, vsx stars: 0, other stars: 1
+# our_name,ucac4_name,ucac4_ra,ucac4_dec,minmax,min,max,var_type,period,period_err,epoch
+RMH-HMB-184,UCAC4 168-212174,304.0541265,-56.5713212,12.76-12.83,12.76,12.83,SR,26.57404,0.705197,2459390.36101,Gaia DR3 6471813642539036928; Gaia DR4 VARIABLE LPV

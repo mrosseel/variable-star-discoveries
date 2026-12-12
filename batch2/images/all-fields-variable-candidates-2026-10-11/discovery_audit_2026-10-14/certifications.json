@@ -1,0 +1,733 @@
+{
+  "5347209411386993792": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report axcen2013-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report axcen2013-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "novelty": {
+      "status": "fail",
+      "reason": "Already present in the original Hugo report axcen2013-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report axcen2013-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "site_build/site/vsx/content/posts/axcen2013-2022/axcen2013-2022.md"
+    ]
+  },
+  "5347025513751305472": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report axcen2013-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report axcen2013-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "novelty": {
+      "status": "fail",
+      "reason": "Already present in the original Hugo report axcen2013-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report axcen2013-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "site_build/site/vsx/content/posts/axcen2013-2022/axcen2013-2022.md"
+    ]
+  },
+  "5347203742029660416": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "Both fresh AX Cen runs show strong seeing dependence (nightly Spearman 0.70 and 0.76); a bright neighbour lies about 13 arcsec away. The old correction is invalid. Source attribution and intrinsic variability require a validated neighbour/seeing model."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "Both fresh AX Cen runs show strong seeing dependence (nightly Spearman 0.70 and 0.76); a bright neighbour lies about 13 arcsec away. The old correction is invalid. Source attribution and intrinsic variability require a validated neighbour/seeing model."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "Both fresh AX Cen runs show strong seeing dependence (nightly Spearman 0.70 and 0.76); a bright neighbour lies about 13 arcsec away. The old correction is invalid. Source attribution and intrinsic variability require a validated neighbour/seeing model."
+    },
+    "novelty": {
+      "status": "pass",
+      "reason": "No direct target match in the archived current VSX, Gaia DR3 variability or SIMBAD variability identifications, or the published ASAS-SN catv2021 screen. Nearby known sources are recorded separately. This is a documented catalogue/literature-index check, not a promise of exhaustive publication coverage."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/AXCen_AXCen-2021-2022_5347203742029660416_validation.png",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/AXCen_AXCen-2013-2019_5347203742029660416_validation.png",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/cutouts/frames.csv"
+    ]
+  },
+  "5913717315706856320": {
+    "attribution": {
+      "status": "pass",
+      "reason": "Six declared low/median/high-flux original-frame checks in both halves show a distinct source at the saved coordinate (central centroid offsets 0.016\u20130.103 pixel). The 13 saved reference/nearby-source curves do not share the target frequency (largest control LS power 0.035). Nightly seeing and radius correlations are -0.017 and 0.028; orientation coverage is constrained. No source-isolating concern is apparent in these checks; the simple contamination estimate is corroborative only."
+    },
+    "intrinsic_variability": {
+      "status": "pass",
+      "reason": "The approximately 5.15-day modulation survives fresh calibration without nightly SysRem or target seeing/orientation correction. Two disjoint comparison groups give 0.122 and 0.118 mag observed 5\u201395% ranges over 99 nights and 4978 usable exposures. A frequency, phase and amplitude fitted to the first 49 nights predicts the last 50 nights with R\u00b2 0.47 and 0.42; control curves lack that modulation. The A/B calibrations share the target aperture, so image and neighbour checks supply separate attribution evidence. These are conditional diagnostics, not a survey FDR estimate."
+    },
+    "novelty": {
+      "status": "pass",
+      "reason": "No direct target match in the archived current VSX, Gaia DR3 variability or SIMBAD variability identifications, or the published ASAS-SN catv2021 screen. Nearby known sources are recorded separately. This is a documented catalogue/literature-index check, not a promise of exhaustive publication coverage."
+    },
+    "evidence_package": {
+      "status": "pass",
+      "reason": "The source has archived exposure-time photometry, fresh nightly data, target/control and withheld-half plots, six comparison-normalized original-frame cutouts and source-host hashes. Observations are nominal V; quote a catalogue G mean plus observed V amplitude, without claiming an absolute V zero point. Variable type and alias-resolved ephemeris remain unassigned; no VSX acceptance is claimed."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/CVAra_discovery_evidence.json",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/CVAra_2020-2021_5913717315706856320_validation.png",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/CVAra_2020-2021_5913717315706856320_fresh_nights.csv",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/cutouts/CVAra_2020-2021_5913717315706856320_cutouts.png",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/cutouts/frames.csv",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/images/CVAra_2020-2021_images.npz"
+    ]
+  },
+  "6271196274194439936": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "The fresh sample has 41 usable nights, sparse earlier coverage and an unconstrained orientation flag. The first-half modulation does not predict the second half; neither a periodic nor an independently validated irregular-variable interpretation is established."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "The fresh sample has 41 usable nights, sparse earlier coverage and an unconstrained orientation flag. The first-half modulation does not predict the second half; neither a periodic nor an independently validated irregular-variable interpretation is established."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "The fresh sample has 41 usable nights, sparse earlier coverage and an unconstrained orientation flag. The first-half modulation does not predict the second half; neither a periodic nor an independently validated irregular-variable interpretation is established."
+    },
+    "novelty": {
+      "status": "pass",
+      "reason": "No direct target match in the archived current VSX, Gaia DR3 variability or SIMBAD variability identifications, or the published ASAS-SN catv2021 screen. Nearby known sources are recorded separately. This is a documented catalogue/literature-index check, not a promise of exhaustive publication coverage."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/GSHya_2019-2021_6271196274194439936_validation.png",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/cutouts/frames.csv"
+    ]
+  },
+  "5338697851393153152": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "The fresh curve is strongly seeing-dependent (rho 0.82), with a season-start enhancement. The old long period and a quiet reference do not separate stellar variation from extraction response."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "The fresh curve is strongly seeing-dependent (rho 0.82), with a season-start enhancement. The old long period and a quiet reference do not separate stellar variation from extraction response."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "The fresh curve is strongly seeing-dependent (rho 0.82), with a season-start enhancement. The old long period and a quiet reference do not separate stellar variation from extraction response."
+    },
+    "novelty": {
+      "status": "pass",
+      "reason": "No direct target match in the archived current VSX, Gaia DR3 variability or SIMBAD variability identifications, or the published ASAS-SN catv2021 screen. Nearby known sources are recorded separately. This is a documented catalogue/literature-index check, not a promise of exhaustive publication coverage."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/TXCar_txcar-2021-2022_5338697851393153152_validation.png",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/cutouts/frames.csv"
+    ]
+  },
+  "5338574328136835840": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "A known eclipsing Gaia source lies 5.97 arcsec away. The fresh target has seeing correlation 0.46 and a large isolated season-start enhancement. A source-resolving photometric model is needed before attribution."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "A known eclipsing Gaia source lies 5.97 arcsec away. The fresh target has seeing correlation 0.46 and a large isolated season-start enhancement. A source-resolving photometric model is needed before attribution."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "A known eclipsing Gaia source lies 5.97 arcsec away. The fresh target has seeing correlation 0.46 and a large isolated season-start enhancement. A source-resolving photometric model is needed before attribution."
+    },
+    "novelty": {
+      "status": "pass",
+      "reason": "No direct target match in the archived current VSX, Gaia DR3 variability or SIMBAD variability identifications, or the published ASAS-SN catv2021 screen. Nearby known sources are recorded separately. This is a documented catalogue/literature-index check, not a promise of exhaustive publication coverage."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/TXCar_txcar-2021-2022_5338574328136835840_validation.png",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/cutouts/frames.csv"
+    ]
+  },
+  "5338785228193367296": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "Fresh target flux correlates with seeing at rho 0.93. The apparent broad modulation cannot be certified as intrinsic even though the two local comparison groups agree; they share target aperture measurements."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "Fresh target flux correlates with seeing at rho 0.93. The apparent broad modulation cannot be certified as intrinsic even though the two local comparison groups agree; they share target aperture measurements."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "Fresh target flux correlates with seeing at rho 0.93. The apparent broad modulation cannot be certified as intrinsic even though the two local comparison groups agree; they share target aperture measurements."
+    },
+    "novelty": {
+      "status": "pass",
+      "reason": "No direct target match in the archived current VSX, Gaia DR3 variability or SIMBAD variability identifications, or the published ASAS-SN catv2021 screen. Nearby known sources are recorded separately. This is a documented catalogue/literature-index check, not a promise of exhaustive publication coverage."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/TXCar_txcar-2021-2022_5338785228193367296_validation.png",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/cutouts/frames.csv"
+    ]
+  },
+  "5338779661915232512": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report txcar2021-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report txcar2021-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "novelty": {
+      "status": "fail",
+      "reason": "Already present in the original Hugo report txcar2021-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report txcar2021-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "site_build/site/vsx/content/posts/txcar2021-2022/txcar2021-2022.md"
+    ]
+  },
+  "5338742690841117568": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report txcar2021-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report txcar2021-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "novelty": {
+      "status": "fail",
+      "reason": "Already present in the original Hugo report txcar2021-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report txcar2021-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "site_build/site/vsx/content/posts/txcar2021-2022/txcar2021-2022.md"
+    ]
+  },
+  "5338684863411723520": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report txcar2021-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report txcar2021-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "novelty": {
+      "status": "fail",
+      "reason": "Already present in the original Hugo report txcar2021-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report txcar2021-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "site_build/site/vsx/content/posts/txcar2021-2022/txcar2021-2022.md"
+    ]
+  },
+  "5338785365632194944": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "The approximately 14-day peak is weak and its first-half model does not reproduce withheld variation in either calibration. The scatter and excursions still need empirical uncertainty and source-specific nuisance validation; failure of a sine fit does not prove constancy."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "The approximately 14-day peak is weak and its first-half model does not reproduce withheld variation in either calibration. The scatter and excursions still need empirical uncertainty and source-specific nuisance validation; failure of a sine fit does not prove constancy."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "The approximately 14-day peak is weak and its first-half model does not reproduce withheld variation in either calibration. The scatter and excursions still need empirical uncertainty and source-specific nuisance validation; failure of a sine fit does not prove constancy."
+    },
+    "novelty": {
+      "status": "pass",
+      "reason": "No direct target match in the archived current VSX, Gaia DR3 variability or SIMBAD variability identifications, or the published ASAS-SN catv2021 screen. Nearby known sources are recorded separately. This is a documented catalogue/literature-index check, not a promise of exhaustive publication coverage."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/TXCar_txcar-2021-2022_5338785365632194944_validation.png",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/cutouts/frames.csv"
+    ]
+  },
+  "5338685722405223296": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report txcar2021-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report txcar2021-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "novelty": {
+      "status": "fail",
+      "reason": "Already present in the original Hugo report txcar2021-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report txcar2021-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "site_build/site/vsx/content/posts/txcar2021-2022/txcar2021-2022.md"
+    ]
+  },
+  "5338788732887067904": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "The fresh curve includes a large season-restart enhancement shared in timing with other TX Car sources. A first-half model has little predictive value. Both irregular variability and a photometric failure remain possible; the target extraction needs validation."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "The fresh curve includes a large season-restart enhancement shared in timing with other TX Car sources. A first-half model has little predictive value. Both irregular variability and a photometric failure remain possible; the target extraction needs validation."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "The fresh curve includes a large season-restart enhancement shared in timing with other TX Car sources. A first-half model has little predictive value. Both irregular variability and a photometric failure remain possible; the target extraction needs validation."
+    },
+    "novelty": {
+      "status": "pass",
+      "reason": "No direct target match in the archived current VSX, Gaia DR3 variability or SIMBAD variability identifications, or the published ASAS-SN catv2021 screen. Nearby known sources are recorded separately. This is a documented catalogue/literature-index check, not a promise of exhaustive publication coverage."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/TXCar_txcar-2021-2022_5338788732887067904_validation.png",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/cutouts/frames.csv"
+    ]
+  },
+  "5338802511142805376": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "The isolated very large brightening and low-level modulation need separate image/PSF checks. The target has a non-negligible approximate contamination estimate (0.04); disjoint comparison groups do not validate its common aperture extraction."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "The isolated very large brightening and low-level modulation need separate image/PSF checks. The target has a non-negligible approximate contamination estimate (0.04); disjoint comparison groups do not validate its common aperture extraction."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "The isolated very large brightening and low-level modulation need separate image/PSF checks. The target has a non-negligible approximate contamination estimate (0.04); disjoint comparison groups do not validate its common aperture extraction."
+    },
+    "novelty": {
+      "status": "pass",
+      "reason": "No direct target match in the archived current VSX, Gaia DR3 variability or SIMBAD variability identifications, or the published ASAS-SN catv2021 screen. Nearby known sources are recorded separately. This is a documented catalogue/literature-index check, not a promise of exhaustive publication coverage."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/TXCar_txcar-2021-2022_5338802511142805376_validation.png",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/cutouts/frames.csv"
+    ]
+  },
+  "5338792890415688064": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "The fresh flux has seeing correlation about 0.40 and strong season-start excursions, with little held-out periodic support. A source-specific nuisance/error model is missing."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "The fresh flux has seeing correlation about 0.40 and strong season-start excursions, with little held-out periodic support. A source-specific nuisance/error model is missing."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "The fresh flux has seeing correlation about 0.40 and strong season-start excursions, with little held-out periodic support. A source-specific nuisance/error model is missing."
+    },
+    "novelty": {
+      "status": "pass",
+      "reason": "No direct target match in the archived current VSX, Gaia DR3 variability or SIMBAD variability identifications, or the published ASAS-SN catv2021 screen. Nearby known sources are recorded separately. This is a documented catalogue/literature-index check, not a promise of exhaustive publication coverage."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/TXCar_txcar-2021-2022_5338792890415688064_validation.png",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/cutouts/frames.csv"
+    ]
+  },
+  "5338743927791689088": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "The fresh flux has moderate seeing and radius dependence (rho -0.37 and -0.28), weak periodic replication and a known eclipsing source 10.39 arcsec away. Attribution requires a crowded-source extraction check."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "The fresh flux has moderate seeing and radius dependence (rho -0.37 and -0.28), weak periodic replication and a known eclipsing source 10.39 arcsec away. Attribution requires a crowded-source extraction check."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "The fresh flux has moderate seeing and radius dependence (rho -0.37 and -0.28), weak periodic replication and a known eclipsing source 10.39 arcsec away. Attribution requires a crowded-source extraction check."
+    },
+    "novelty": {
+      "status": "pass",
+      "reason": "No direct target match in the archived current VSX, Gaia DR3 variability or SIMBAD variability identifications, or the published ASAS-SN catv2021 screen. Nearby known sources are recorded separately. This is a documented catalogue/literature-index check, not a promise of exhaustive publication coverage."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/TXCar_txcar-2021-2022_5338743927791689088_validation.png",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/cutouts/frames.csv"
+    ]
+  },
+  "5338584223742285568": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report txcar2021-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report txcar2021-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "novelty": {
+      "status": "fail",
+      "reason": "Already present in the original Hugo report txcar2021-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report txcar2021-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "site_build/site/vsx/content/posts/txcar2021-2022/txcar2021-2022.md"
+    ]
+  },
+  "5338697576515423872": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "Large excursions and sparse early coverage remain in the fresh curve; radius dependence is about -0.36 and a first-half model predicts the second half poorly. Intrinsic irregular variability has not been separated from measurement failures."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "Large excursions and sparse early coverage remain in the fresh curve; radius dependence is about -0.36 and a first-half model predicts the second half poorly. Intrinsic irregular variability has not been separated from measurement failures."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "Large excursions and sparse early coverage remain in the fresh curve; radius dependence is about -0.36 and a first-half model predicts the second half poorly. Intrinsic irregular variability has not been separated from measurement failures."
+    },
+    "novelty": {
+      "status": "pass",
+      "reason": "No direct target match in the archived current VSX, Gaia DR3 variability or SIMBAD variability identifications, or the published ASAS-SN catv2021 screen. Nearby known sources are recorded separately. This is a documented catalogue/literature-index check, not a promise of exhaustive publication coverage."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/TXCar_txcar-2021-2022_5338697576515423872_validation.png",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/cutouts/frames.csv"
+    ]
+  },
+  "5338757018853318784": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "Fresh flux has seeing correlation about -0.47, substantial scatter and poor periodic replication. Empirical errors and extraction response need validation before interpreting it as an irregular variable."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "Fresh flux has seeing correlation about -0.47, substantial scatter and poor periodic replication. Empirical errors and extraction response need validation before interpreting it as an irregular variable."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "Fresh flux has seeing correlation about -0.47, substantial scatter and poor periodic replication. Empirical errors and extraction response need validation before interpreting it as an irregular variable."
+    },
+    "novelty": {
+      "status": "pass",
+      "reason": "No direct target match in the archived current VSX, Gaia DR3 variability or SIMBAD variability identifications, or the published ASAS-SN catv2021 screen. Nearby known sources are recorded separately. This is a documented catalogue/literature-index check, not a promise of exhaustive publication coverage."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/TXCar_txcar-2021-2022_5338757018853318784_validation.png",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/cutouts/frames.csv"
+    ]
+  },
+  "5338691391761919360": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "A very large season-restart enhancement dominates the fresh curve and its inferred range; the same epoch is problematic in several TX Car sources. Neither a long period nor a validated irregular stellar signal is established."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "A very large season-restart enhancement dominates the fresh curve and its inferred range; the same epoch is problematic in several TX Car sources. Neither a long period nor a validated irregular stellar signal is established."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "A very large season-restart enhancement dominates the fresh curve and its inferred range; the same epoch is problematic in several TX Car sources. Neither a long period nor a validated irregular stellar signal is established."
+    },
+    "novelty": {
+      "status": "pass",
+      "reason": "No direct target match in the archived current VSX, Gaia DR3 variability or SIMBAD variability identifications, or the published ASAS-SN catv2021 screen. Nearby known sources are recorded separately. This is a documented catalogue/literature-index check, not a promise of exhaustive publication coverage."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/TXCar_txcar-2021-2022_5338691391761919360_validation.png",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/cutouts/frames.csv"
+    ]
+  },
+  "5338884871424414848": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "Sparse early seasons, low-S/N measurements and a mostly late dense season make the global range and long timescale extraction-sensitive. A first-half model does not reproduce later measurements; reliable irregular-variable evidence is still missing."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "Sparse early seasons, low-S/N measurements and a mostly late dense season make the global range and long timescale extraction-sensitive. A first-half model does not reproduce later measurements; reliable irregular-variable evidence is still missing."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "Sparse early seasons, low-S/N measurements and a mostly late dense season make the global range and long timescale extraction-sensitive. A first-half model does not reproduce later measurements; reliable irregular-variable evidence is still missing."
+    },
+    "novelty": {
+      "status": "pass",
+      "reason": "No direct target match in the archived current VSX, Gaia DR3 variability or SIMBAD variability identifications, or the published ASAS-SN catv2021 screen. Nearby known sources are recorded separately. This is a documented catalogue/literature-index check, not a promise of exhaustive publication coverage."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/TXCar_txcar-2021-2022_5338884871424414848_validation.png",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/cutouts/frames.csv"
+    ]
+  },
+  "5338761623058270976": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "Fresh photometry is predominantly noisy with a weak approximately 5.9-day training peak that does not predict withheld measurements. An empirical error/extraction check is needed; absence of a stable period is not itself a rejection."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "Fresh photometry is predominantly noisy with a weak approximately 5.9-day training peak that does not predict withheld measurements. An empirical error/extraction check is needed; absence of a stable period is not itself a rejection."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "Fresh photometry is predominantly noisy with a weak approximately 5.9-day training peak that does not predict withheld measurements. An empirical error/extraction check is needed; absence of a stable period is not itself a rejection."
+    },
+    "novelty": {
+      "status": "pass",
+      "reason": "No direct target match in the archived current VSX, Gaia DR3 variability or SIMBAD variability identifications, or the published ASAS-SN catv2021 screen. Nearby known sources are recorded separately. This is a documented catalogue/literature-index check, not a promise of exhaustive publication coverage."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/TXCar_txcar-2021-2022_5338761623058270976_validation.png",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/cutouts/frames.csv"
+    ]
+  },
+  "5338883565754285056": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "Fresh flux includes zero/negative measurements; the old five-magnitude range is invalid. Low-S/N flux likelihoods and a validated extraction are needed before an amplitude or intrinsic-variability claim."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "Fresh flux includes zero/negative measurements; the old five-magnitude range is invalid. Low-S/N flux likelihoods and a validated extraction are needed before an amplitude or intrinsic-variability claim."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "Fresh flux includes zero/negative measurements; the old five-magnitude range is invalid. Low-S/N flux likelihoods and a validated extraction are needed before an amplitude or intrinsic-variability claim."
+    },
+    "novelty": {
+      "status": "pass",
+      "reason": "No direct target match in the archived current VSX, Gaia DR3 variability or SIMBAD variability identifications, or the published ASAS-SN catv2021 screen. Nearby known sources are recorded separately. This is a documented catalogue/literature-index check, not a promise of exhaustive publication coverage."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/TXCar_txcar-2021-2022_5338883565754285056_validation.png",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/cutouts/frames.csv"
+    ]
+  },
+  "5338378443256889216": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "A faint noisy curve and sparse second-season coverage do not give a replicated modulation or independently validated irregular variation. Measurement errors and crowded-source extraction remain unresolved."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "A faint noisy curve and sparse second-season coverage do not give a replicated modulation or independently validated irregular variation. Measurement errors and crowded-source extraction remain unresolved."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "A faint noisy curve and sparse second-season coverage do not give a replicated modulation or independently validated irregular variation. Measurement errors and crowded-source extraction remain unresolved."
+    },
+    "novelty": {
+      "status": "pass",
+      "reason": "No direct target match in the archived current VSX, Gaia DR3 variability or SIMBAD variability identifications, or the published ASAS-SN catv2021 screen. Nearby known sources are recorded separately. This is a documented catalogue/literature-index check, not a promise of exhaustive publication coverage."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/TXCar_txcar-2021-2022_5338378443256889216_validation.png",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/cutouts/frames.csv"
+    ]
+  },
+  "4477892083444444544": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "Approximately 18\u201320-day changes remain plausible, but the fresh extraction has an unconstrained orientation flag and radius correlation about -0.39. Resolve position/orientation effects and changing modulation before counting a discovery."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "Approximately 18\u201320-day changes remain plausible, but the fresh extraction has an unconstrained orientation flag and radius correlation about -0.39. Resolve position/orientation effects and changing modulation before counting a discovery."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "Approximately 18\u201320-day changes remain plausible, but the fresh extraction has an unconstrained orientation flag and radius correlation about -0.39. Resolve position/orientation effects and changing modulation before counting a discovery."
+    },
+    "novelty": {
+      "status": "pass",
+      "reason": "No direct target match in the archived current VSX, Gaia DR3 variability or SIMBAD variability identifications, or the published ASAS-SN catv2021 screen. Nearby known sources are recorded separately. This is a documented catalogue/literature-index check, not a promise of exhaustive publication coverage."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/V3721Oph_2018-2019-2020_4477892083444444544_validation.png",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/cutouts/frames.csv"
+    ]
+  },
+  "4477856216181038336": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report v3721oph2018-2020. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report v3721oph2018-2020. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "novelty": {
+      "status": "fail",
+      "reason": "Already present in the original Hugo report v3721oph2018-2020. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report v3721oph2018-2020. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "site_build/site/vsx/content/posts/v3721oph2018-2020/v3721oph2018-2020.md"
+    ]
+  },
+  "4477979327126092160": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "A roughly 2.18-day modulation remains plausible, but the fresh extraction has an unconstrained orientation flag and A/B held-out support differs. Daily aliases, nearby-source attribution and orientation-stratified replication remain unresolved."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "A roughly 2.18-day modulation remains plausible, but the fresh extraction has an unconstrained orientation flag and A/B held-out support differs. Daily aliases, nearby-source attribution and orientation-stratified replication remain unresolved."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "A roughly 2.18-day modulation remains plausible, but the fresh extraction has an unconstrained orientation flag and A/B held-out support differs. Daily aliases, nearby-source attribution and orientation-stratified replication remain unresolved."
+    },
+    "novelty": {
+      "status": "pass",
+      "reason": "No direct target match in the archived current VSX, Gaia DR3 variability or SIMBAD variability identifications, or the published ASAS-SN catv2021 screen. Nearby known sources are recorded separately. This is a documented catalogue/literature-index check, not a promise of exhaustive publication coverage."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/V3721Oph_2018-2019-2020_4477979327126092160_validation.png",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/cutouts/frames.csv"
+    ]
+  },
+  "4478273205966098816": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "A roughly 4.69-day modulation remains plausible. The known semiregular Brh V93 is 16.64 arcsec away; the fresh extraction has an unconstrained orientation flag and A/B withheld predictions differ. Resolve contamination and orientation without retuning the held-out phase."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "A roughly 4.69-day modulation remains plausible. The known semiregular Brh V93 is 16.64 arcsec away; the fresh extraction has an unconstrained orientation flag and A/B withheld predictions differ. Resolve contamination and orientation without retuning the held-out phase."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "A roughly 4.69-day modulation remains plausible. The known semiregular Brh V93 is 16.64 arcsec away; the fresh extraction has an unconstrained orientation flag and A/B withheld predictions differ. Resolve contamination and orientation without retuning the held-out phase."
+    },
+    "novelty": {
+      "status": "pass",
+      "reason": "No direct target match in the archived current VSX, Gaia DR3 variability or SIMBAD variability identifications, or the published ASAS-SN catv2021 screen. Nearby known sources are recorded separately. This is a documented catalogue/literature-index check, not a promise of exhaustive publication coverage."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/V3721Oph_2018-2019-2020_4478273205966098816_validation.png",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/cutouts/frames.csv"
+    ]
+  },
+  "4477859995751964416": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "The fresh flux has seeing anticorrelation about -0.51; the roughly 5.2-day signal changes between seasons and does not predict withheld variation. Source-specific nuisance effects and intrinsic variability remain unresolved."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "The fresh flux has seeing anticorrelation about -0.51; the roughly 5.2-day signal changes between seasons and does not predict withheld variation. Source-specific nuisance effects and intrinsic variability remain unresolved."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "The fresh flux has seeing anticorrelation about -0.51; the roughly 5.2-day signal changes between seasons and does not predict withheld variation. Source-specific nuisance effects and intrinsic variability remain unresolved."
+    },
+    "novelty": {
+      "status": "pass",
+      "reason": "No direct target match in the archived current VSX, Gaia DR3 variability or SIMBAD variability identifications, or the published ASAS-SN catv2021 screen. Nearby known sources are recorded separately. This is a documented catalogue/literature-index check, not a promise of exhaustive publication coverage."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/V3721Oph_2018-2019-2020_4477859995751964416_validation.png",
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/cutouts/frames.csv"
+    ]
+  },
+  "6471813642539036928": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report hvpav2019-2021. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report hvpav2019-2021. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "novelty": {
+      "status": "fail",
+      "reason": "Already present in the original Hugo report hvpav2019-2021. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report hvpav2019-2021. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "site_build/site/vsx/content/posts/hvpav2019-2021/hvpav2019-2021.md"
+    ]
+  },
+  "5338587827164839552": {
+    "attribution": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report txcar2021-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "intrinsic_variability": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report txcar2021-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "novelty": {
+      "status": "fail",
+      "reason": "Already present in the original Hugo report txcar2021-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "evidence_package": {
+      "status": "unresolved",
+      "reason": "Already present in the original Hugo report txcar2021-2022. This audit excludes it from additional discoveries and does not recertify or erase the historical discovery claim."
+    },
+    "evidence": [
+      "data/josch/variables_allfields_2026-10-11/discovery_audit_2026-10-14/catalogues/query_summary.json",
+      "site_build/site/vsx/content/posts/txcar2021-2022/txcar2021-2022.md"
+    ]
+  }
+}

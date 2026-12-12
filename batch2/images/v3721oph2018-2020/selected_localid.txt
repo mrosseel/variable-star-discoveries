@@ -1,0 +1,3 @@
+# resultdir: /home/mike/dev/amateur_astro/disks/data/josch/hugo/v3721oph2018-2020/, vastdir: forced photometry V3721Oph, vsx stars: 0, other stars: 1
+# our_name,local_id,ucac4_name,ucac4_force,minmax,min,max,var_type,period,period_err,epoch
+RMH-HMB-191,2212,UCAC4 485-079542,False,14.78-14.96,14.78,14.96,SR,27.71764,0.037062,2458289.58164,Gaia DR3 4477856216181038336

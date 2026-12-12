@@ -1,0 +1,16 @@
+{
+  "url": "https://vizier.cds.unistra.fr/viz-bin/asu-tsv",
+  "params": {
+    "-source": "II/366/catv2021",
+    "-c": "164.65458960389 -58.96703444188",
+    "-c.rd": 0.6037492240156628,
+    "-out": "ASASSN-V,RAJ2000,DEJ2000,Type,Per,GaiaDR3,GaiaDR2",
+    "-out.max": "unlimited"
+  },
+  "method": "GET",
+  "queried_at_utc": "2026-10-14T20:07:14.911539+00:00",
+  "http_status": 200,
+  "final_url": "https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=164.65458960389+-58.96703444188&-c.rd=0.6037492240156628&-out=ASASSN-V%2CRAJ2000%2CDEJ2000%2CType%2CPer%2CGaiaDR3%2CGaiaDR2&-out.max=unlimited",
+  "content_type": "text/tab-separated-values",
+  "sha256": "66113ea9e204bb5a9238f305e430d63634af94edb79b7ecaf43d38fd15074a76"
+}

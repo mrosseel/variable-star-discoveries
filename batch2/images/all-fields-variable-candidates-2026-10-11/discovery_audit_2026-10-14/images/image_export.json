@@ -1,0 +1,5771 @@
+{
+  "scope": "independent calibration/attribution diagnostics; no production mutation",
+  "calibration_code_sha256": "3abd0651b8919a28244845052234ac8f343a15944ab90d5c2c88dec6c794a4be",
+  "export_code_sha256": "9f2c9647e4f901d094fc241b00d2664dbdb46cde298ab7fbb0a6ce0bf884b526",
+  "records": [
+    {
+      "field": "CVAra",
+      "run": "2020-2021",
+      "status": "exported",
+      "file": "CVAra_2020-2021_images.npz",
+      "candidate_stars": [
+        "5913717315706856320"
+      ],
+      "quality": {
+        "5913711577630461568": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5913711715069430912": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00015720033011354566,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5913712260521502848": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.004624582247567871,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5913713055099361024": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5913713737990252160": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5913716933448049664": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5913716933448492800": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 2.9920909000311102,
+          "level_flag": true,
+          "orientation_unconstrained": false
+        },
+        "5913716937740589184": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 3.052970575567952,
+          "level_flag": true,
+          "orientation_unconstrained": false
+        },
+        "5913716937749726720": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.14077950006361087,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5913716937749733120": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.03209524097816556,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5913717143908170880": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5913717281347112576": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5913717315697727232": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 2.2646364836718433,
+          "level_flag": true,
+          "orientation_unconstrained": false
+        },
+        "5913717315706853376": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.06433322265200313,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5913717315706856320": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00957700518175476,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5913717315706856576": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.22736074473247633,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5913717315706856704": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.250788416308528,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5913717350066598656": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5913717521865295744": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5914075653418792832": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5914088469601250944": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 2.4452505331350707e-05,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5914090462470879360": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5914092863340808448": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        }
+      },
+      "controls": {
+        "5913717315706856320": {
+          "reference": "5914075653418792832",
+          "comparison_groups": [
+            [
+              "5913717521865295744",
+              "5914092863340808448",
+              "5913713737990252160",
+              "5913712260521502848"
+            ],
+            [
+              "5914090462470879360",
+              "5913711715069430912",
+              "5913713055099361024",
+              "5914088469601250944",
+              "5913711577630461568"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "5913716937749733120",
+              "separation_arcsec": 25.41926693799755,
+              "g": 13.627783
+            },
+            {
+              "star": "5913716937749726720",
+              "separation_arcsec": 53.200919082373176,
+              "g": 14.999929
+            },
+            {
+              "star": "5913717315706856704",
+              "separation_arcsec": 14.369041786984308,
+              "g": 15.411613
+            },
+            {
+              "star": "5913717350066598656",
+              "separation_arcsec": 39.08313638771933,
+              "g": 15.929224
+            },
+            {
+              "star": "5913717315706856576",
+              "separation_arcsec": 15.877936481165717,
+              "g": 16.118683
+            },
+            {
+              "star": "5913716933448492800",
+              "separation_arcsec": 29.525116934333465,
+              "g": 16.128126
+            },
+            {
+              "star": "5913716933448049664",
+              "separation_arcsec": 28.760272654045718,
+              "g": 16.144869
+            },
+            {
+              "star": "5913717281347112576",
+              "separation_arcsec": 47.10408520464188,
+              "g": 16.329834
+            },
+            {
+              "star": "5913717143908170880",
+              "separation_arcsec": 55.1501132532771,
+              "g": 16.521784
+            },
+            {
+              "star": "5913717315697727232",
+              "separation_arcsec": 11.374269763707877,
+              "g": 16.59523
+            },
+            {
+              "star": "5913717315706853376",
+              "separation_arcsec": 13.903802102413378,
+              "g": 16.61715
+            },
+            {
+              "star": "5913716937740589184",
+              "separation_arcsec": 55.31219093168362,
+              "g": 16.670158
+            }
+          ]
+        }
+      },
+      "source_metadata": {
+        "images.csv": "6d98474a2f53bac6025c70a7d4ad77bea6f89f2528e7f2147d5148a8727defe4",
+        "gaia.csv": "997b1f6c83cb0f6b0fffe127dd1554a18792012417b5a1a1be602e326b69c762"
+      },
+      "raw_array_shapes": {
+        "relative": [
+          5273,
+          28223
+        ],
+        "raw_flux": [
+          12390,
+          2,
+          28223
+        ],
+        "xs": [
+          12390,
+          28223
+        ],
+        "ys": [
+          12390,
+          28223
+        ]
+      },
+      "source_image_rows": 5273,
+      "kept_image_rows": 5060,
+      "input_was_chronological": true
+    },
+    {
+      "field": "AXCen",
+      "run": "AXCen-2021-2022",
+      "status": "exported",
+      "file": "AXCen_AXCen-2021-2022_images.npz",
+      "candidate_stars": [
+        "5347209411386993792",
+        "5347025513751305472",
+        "5347203742029660416"
+      ],
+      "quality": {
+        "5341175291577365120": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5341198003363800960": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00058905525175637,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5341198514441482496": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0014774836063399129,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5346997514883751680": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00014751829287450163,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347002153448711040": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.006162806128009838,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347002222168179968": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347002497046072320": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347003252960382336": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0003258638952680796,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347003867114517376": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.004488640016175536,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347025513751305472": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.000711748472873757,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347026273986244352": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0010783653073245753,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347027957612706432": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347027991973156096": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.000618727913190064,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347029533839072640": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347180789725306624": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.000282844954455632,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347193296669713536": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347193880785024256": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.004054409062420765,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347194671058998528": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.10413660642521869,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347195388300120448": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0029214071610712752,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347196526485397248": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347196556530501888": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347196728329992192": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00079703676524431,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347200404821205376": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347201096329872000": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347201779210737280": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00034309561721268696,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347202161486634240": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00014169840847779618,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347202367618262400": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347202706923675904": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347202883036243968": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347203054835504256": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347203604590682880": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0003823326093888758,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347203673310189696": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00013904327407802063,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347203707669910656": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.018486933412460035,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347203707669915136": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0007590818160656819,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347203742029659648": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00030986232136689305,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347203742029660416": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.06765127252462778,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347204119986804736": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347209308307769088": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "5347209377027237504": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0003387549460368431,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "5347209377027242880": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "5347209411386993792": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "5347209480106486144": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.10229229538496974,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        }
+      },
+      "controls": {
+        "5347209411386993792": {
+          "reference": "5346997514883751680",
+          "comparison_groups": [
+            [
+              "5347196556530501888",
+              "5347196728329992192",
+              "5347196526485397248",
+              "5347195388300120448"
+            ],
+            [
+              "5347193296669713536",
+              "5347201779210737280",
+              "5347194671058998528",
+              "5347200404821205376",
+              "5347193880785024256"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "5347209377027242880",
+              "separation_arcsec": 51.232939982435916,
+              "g": 11.255202
+            },
+            {
+              "star": "5347209308307769088",
+              "separation_arcsec": 25.800836698100007,
+              "g": 11.534707
+            },
+            {
+              "star": "5347209377027237504",
+              "separation_arcsec": 47.06702650160521,
+              "g": 13.335549
+            },
+            {
+              "star": "5347209480106486144",
+              "separation_arcsec": 43.647606736462194,
+              "g": 13.875806
+            }
+          ]
+        },
+        "5347025513751305472": {
+          "reference": "5341175291577365120",
+          "comparison_groups": [
+            [
+              "5347027991973156096",
+              "5347029533839072640",
+              "5347026273986244352",
+              "5347027957612706432"
+            ],
+            [
+              "5347003867114517376",
+              "5347002222168179968",
+              "5347002497046072320",
+              "5347003252960382336",
+              "5347002153448711040"
+            ]
+          ],
+          "neighbours": []
+        },
+        "5347203742029660416": {
+          "reference": "5347180789725306624",
+          "comparison_groups": [
+            [
+              "5347203054835504256",
+              "5341198514441482496",
+              "5347202883036243968",
+              "5347202367618262400"
+            ],
+            [
+              "5347202706923675904",
+              "5341198003363800960",
+              "5347202161486634240",
+              "5347201779210737280",
+              "5347201096329872000"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "5347203742029659648",
+              "separation_arcsec": 13.128760244829202,
+              "g": 11.007302
+            },
+            {
+              "star": "5347203707669915136",
+              "separation_arcsec": 18.795618782586626,
+              "g": 13.268528
+            },
+            {
+              "star": "5347204119986804736",
+              "separation_arcsec": 49.63702359531486,
+              "g": 13.65418
+            },
+            {
+              "star": "5347203604590682880",
+              "separation_arcsec": 57.143307520336535,
+              "g": 14.253695
+            },
+            {
+              "star": "5347203673310189696",
+              "separation_arcsec": 46.43508985215178,
+              "g": 14.816648
+            },
+            {
+              "star": "5347203707669910656",
+              "separation_arcsec": 33.005282704023266,
+              "g": 15.113801
+            }
+          ]
+        }
+      },
+      "source_metadata": {
+        "images.csv": "75ce3e22214cd72f014f5d75a7014b023594415cc1793f3d3e0b49f4f1f81c3e",
+        "gaia.csv": "9a7c7eeabf6627cfedd0de95979ab2907f941f6acd85b3ff52f718b23d7e2a46"
+      },
+      "raw_array_shapes": {
+        "relative": [
+          8243,
+          41020
+        ],
+        "raw_flux": [
+          8358,
+          2,
+          41020
+        ],
+        "xs": [
+          8358,
+          41020
+        ],
+        "ys": [
+          8358,
+          41020
+        ]
+      },
+      "source_image_rows": 8243,
+      "kept_image_rows": 7210,
+      "input_was_chronological": true
+    },
+    {
+      "field": "GSHya",
+      "run": "2019-2021",
+      "status": "exported",
+      "file": "GSHya_2019-2021_images.npz",
+      "candidate_stars": [
+        "6271196274194439936"
+      ],
+      "quality": {
+        "6271143291477465728": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "6271146413918096896": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00193336697962188,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "6271146796170793984": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "6271147036689114880": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "6271147174127915392": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "6271147685228415872": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "6271147998761652480": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "6271154389673001984": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "6271194899804530304": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "6271196274194439936": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "6271196445993132032": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "6271201565593792640": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        }
+      },
+      "controls": {
+        "6271196274194439936": {
+          "reference": "6271143291477465728",
+          "comparison_groups": [
+            [
+              "6271194899804530304",
+              "6271147998761652480",
+              "6271147685228415872",
+              "6271201565593792640"
+            ],
+            [
+              "6271147174127915392",
+              "6271146796170793984",
+              "6271146413918096896",
+              "6271154389673001984",
+              "6271147036689114880"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "6271196445993132032",
+              "separation_arcsec": 34.653594424681216,
+              "g": 16.169548
+            }
+          ]
+        }
+      },
+      "source_metadata": {
+        "images.csv": "d5f01e508f595a5e8cf5bb613ffb297b48ab22b94ea4e6778ed128fc074c79dd",
+        "gaia.csv": "26e1eafbcd7ac845571b53ba49411d7a74eae239dff3242d5a31032d8c3e15ee"
+      },
+      "raw_array_shapes": {
+        "relative": [
+          5409,
+          5862
+        ],
+        "raw_flux": [
+          5476,
+          3,
+          5862
+        ],
+        "xs": [
+          5476,
+          5862
+        ],
+        "ys": [
+          5476,
+          5862
+        ]
+      },
+      "source_image_rows": 5409,
+      "kept_image_rows": 4932,
+      "input_was_chronological": true
+    },
+    {
+      "field": "HVPav",
+      "run": "2019-2021",
+      "status": "not_reextracted_prior_Hugo_checked_input_differs"
+    },
+    {
+      "field": "TXCar",
+      "run": "txcar-2021-2022",
+      "status": "exported",
+      "file": "TXCar_txcar-2021-2022_images.npz",
+      "candidate_stars": [
+        "5338697851393153152",
+        "5338574328136835840",
+        "5338785228193367296",
+        "5338779661915232512",
+        "5338742690841117568",
+        "5338684863411723520",
+        "5338785365632194944",
+        "5338685722405223296",
+        "5338788732887067904",
+        "5338802511142805376",
+        "5338792890415688064",
+        "5338743927791689088",
+        "5338584223742285568",
+        "5338697576515423872",
+        "5338757018853318784",
+        "5338691391761919360",
+        "5338884871424414848",
+        "5338761623058270976",
+        "5338883565754285056",
+        "5338378443256889216",
+        "5338587827164839552"
+      ],
+      "quality": {
+        "5338378202738714752": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338378237105535488": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338378408897136512": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338378408897144832": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338378443256889216": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338378443256900224": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338558728814042496": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 1.5587679544370676e-05,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338568452620893952": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338568654430556928": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.12223578433711384,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338574328136835840": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.016600424481557092,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338574328136836608": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.24571997953125355,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338574328136840576": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338574358147138560": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.13970453245495895,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338574362496583680": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338574529945128320": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0011145541597162494,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338574568654998016": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.05177349600441404,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338574568655001344": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.005032545271803294,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338580993926724992": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.05213435869681952,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338581612402104320": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.05981427489764546,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338581818560522496": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.009548403442828337,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338582677553874944": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.015324957116480908,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338582746273343360": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.007689725925653467,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338582746273353728": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.000999817004589158,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338582746273533824": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.3106097206046352,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338583394757250560": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0038476240814036716,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338584155022635648": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.001981215003132943,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338584155022636800": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.011072149804360115,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338584189382387968": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.07941360280733507,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338584189382392960": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0970396639758126,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338584189382396416": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.06403265436470523,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338584189382548352": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.5175851680936355,
+          "level_flag": true,
+          "orientation_unconstrained": false
+        },
+        "5338584223742111232": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.013861780464921123,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338584223742285568": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338584223742286080": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.1485637724091123,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338584292461624320": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.020912958269287827,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338587002530150016": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.004429045337000007,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338587449206749824": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.07842521625023222,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338587625356909952": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.014917342905632036,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338587762796088576": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0033609666557669828,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338587797155824256": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0005759685158669527,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338587827164839552": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338587865875073536": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338587865875305088": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.1970230428976423,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338587900234821376": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0013960656793580077,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338587934594549248": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338587934594558848": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.010880257378248376,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338589721301051392": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.02640459455816852,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338590717733298432": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0008998942299560855,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338592092122692224": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00663107384028786,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338593015485448192": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0051048468980893925,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338684000067439232": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338684107497491968": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338684279296120576": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0006944358815124051,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338684554173771392": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0012084941369123424,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338684657253030784": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.05223645563687251,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338684794692248192": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.18515842580154707,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338684794692248576": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338684829051736576": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338684863411723520": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0013660628939122764,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338684897771469312": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0007691442795016029,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338684897771557632": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.1532946513745708,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338685172649144192": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.001165524756179029,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338685722405219584": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0006301179818198055,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338685722405223296": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00803437506574194,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338685756764963456": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0031832721129655874,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338685756764966528": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.017560348498043686,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338685825484439296": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338686924995888768": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338687058084138112": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338687062434876544": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.005990296396358054,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338687268593303808": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.043938555827144316,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338688196306127872": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.019813697566414934,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338688265025613952": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0010847040982268873,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338690150486137088": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.022968793067998466,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338690567128204160": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.3261638101234099,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338690601487924224": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338690601487926912": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338690635819493120": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 1.9306261710472277,
+          "level_flag": true,
+          "orientation_unconstrained": false
+        },
+        "5338690635847676800": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338690734575801728": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0003891907163079301,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338690738926903168": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338691009453709056": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.08661853625462598,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338691013804750208": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 10.395130110867413,
+          "level_flag": true,
+          "orientation_unconstrained": false
+        },
+        "5338691353051141888": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.276428624435188,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338691357402166528": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.005231443743244821,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338691391761919360": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.01594755538150431,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338691391761920256": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.011721977162820633,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338691391761924480": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.006582665605108569,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338691391762067456": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.003962618311590409,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338691426121648896": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338691490490101248": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.07132590193450922,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338691494841148544": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0037702520835933384,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338691765367952640": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338693075389458688": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00033312884764972854,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338696373924345600": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.007354160109483954,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338696477003620096": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 8.682241562542503e-05,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338697542155492480": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00020649257333839172,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338697542155493888": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338697576515245696": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338697576515252608": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0009734762182354792,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338697576515256192": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.10457535469676707,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338697576515423872": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338697610874966784": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338697610874972544": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338697610874974720": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.029175088990098404,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338697645234723584": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338697713954174848": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.006685255633506354,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338697782673656192": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338697851393153152": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.044365807489147764,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338697851393157376": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.5710623856671769,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338697851393160448": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.09341077500314131,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338697950120931712": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.006545019847855056,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338697954472387328": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338697954472549760": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0031420519977238804,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338698224998844032": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338742514700791936": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.003936290758333834,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338742587761614464": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338742587761616128": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.08695080426841906,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338742587761620608": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0022878126060841297,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338742622121367168": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.009247534914677962,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338742686499519232": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.10857710099269452,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338742690840844928": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.018321268630944642,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338742690840851584": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.1085818960839898,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338742690840855040": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.2784009498433379,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338742690841117568": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.007587953978488686,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338742725200599424": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.08787981776084791,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338742725200605184": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.049388674475008464,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338743652913496704": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0024659039949916435,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338743854730394240": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00040255341282668163,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338743859025910400": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.5196998792148804,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338743859071922944": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.8862995956187766,
+          "level_flag": true,
+          "orientation_unconstrained": false
+        },
+        "5338743859071924992": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.2929939518023218,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338743893431670784": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0004619149744890479,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338743893431675648": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.01415727413275834,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338743893431960320": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338743927791398656": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.000493581751823261,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338743927791405696": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0006645421565688909,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338743927791689088": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338743962151152640": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338743962151164416": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338744370126467072": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.011042802702890583,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338744511907062528": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.08997763541146031,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338746637869200256": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0025014560160395846,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338746779650497152": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.006417797579309377,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338747221985145216": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 7.333383999171927e-05,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338748012259149824": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.013137654924719726,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338748257119275392": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.003340591612848198,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338749322271050240": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.04026901612431036,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338750627941105152": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338750657959141376": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338752723885294336": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338753445440016512": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0003463650959102793,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338753750335249792": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.6872953440381843,
+          "level_flag": true,
+          "orientation_unconstrained": false
+        },
+        "5338753754677970560": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338754197011946240": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338756228579349504": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.006545816894498312,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338756915774087552": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.01440509479142938,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338756950133845120": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 1.9732318235985151,
+          "level_flag": true,
+          "orientation_unconstrained": false
+        },
+        "5338756950133845376": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.11753461387925841,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338756980150963200": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.000359195134219339,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338756984493549184": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.08289641740062362,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338756984493564800": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338757014510715776": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338757018853318784": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.010560282572807816,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338757018853322624": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338757328090982784": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338757328090984064": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.08882521758244227,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338757328090986240": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.8570449749393856,
+          "level_flag": true,
+          "orientation_unconstrained": false
+        },
+        "5338757328090988416": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338757431175530112": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00020002137895024772,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338757465529978752": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0001654278595432036,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338757534249464448": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00010420927146801672,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338760317393543424": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0020981299421408356,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338761382540090112": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338761416899846016": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338761485619286144": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338761588698511360": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338761588698651648": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338761623058270208": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.05837903287227661,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338761623058270976": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.007875333731395076,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338761623058278016": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00013055976551032774,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338761623058391680": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.46880849253301415,
+          "level_flag": true,
+          "orientation_unconstrained": false
+        },
+        "5338761623058391936": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.024293577285706715,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338761794856978432": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338761794856998272": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338762001015412480": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.05454748540607121,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338762585131658880": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0038174399140320364,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338762722570302464": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338763581563761280": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00868903250868505,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338763856441664256": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 6.820949330361672e-05,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338764200039086848": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0032215838963040775,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338764440557338368": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338765260848536064": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00046465691171459263,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338765265152955136": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 17.02212512275797,
+          "level_flag": true,
+          "orientation_unconstrained": false
+        },
+        "5338765265191219328": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.05365501457888383,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338765398286329344": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0010885149931267458,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338765402630132096": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338765570085025408": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0004659964940913584,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338766158544384896": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.18706396345650908,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338769319640268032": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.014327075815516859,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338769487095188224": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338771106340014848": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0056651162736672716,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338771175059505920": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0023635948576627448,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338777050574820992": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00025490886822449933,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338779283958091648": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338779283958105600": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338779387037325824": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 5.566238567123506e-05,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338779485780721408": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.025014392267539015,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338779490116614656": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.1383483176917642,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338779490116616064": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.18512052631099538,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338779490116618496": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.9176581108094607,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338779554500234752": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.12338157515690229,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338779657579425536": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.001345542258548296,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338779661915232512": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00184515433991028,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338779661915239296": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.07120701716407364,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338779691939199104": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.007403892221403965,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338779799354248960": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338779829378293504": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 2.7839781697989838e-05,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338781856600995584": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.02243026316259417,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338781964018241152": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.010473904352268793,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338781998377966080": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0008612147582150579,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338784644077716992": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00580088050514224,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338784983337183104": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0024024809406078683,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338785056394694400": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0008561455550351909,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338785056394703872": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0012583584957969092,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338785125114134656": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338785228193362944": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.006113697201760394,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338785228193367296": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.07980224177419754,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338785228193369216": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.27737351413392575,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338785262553124736": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0001031679143612428,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338785262553125120": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338785296912836992": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.1313820409806844,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338785361296023936": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338785365632194944": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338785395654045056": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338785399991944704": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338785399991945472": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.44637781197244786,
+          "level_flag": true,
+          "orientation_unconstrained": false
+        },
+        "5338785399991950208": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.04451157883381899,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338785498735050112": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338786327705012736": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338787152338870272": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338787495936264960": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338787663396770432": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.005223614957096674,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338787972634414592": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.7650498180964401,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338788664167587712": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.067725587268058,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338788664167589760": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.05490222857186192,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338788694188940672": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338788698527336960": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338788698527354368": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.24100311297976687,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338788728548680064": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0025296017350106685,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338788732887067904": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338788732897235200": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.2053688783904701,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338788762908417024": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.13846023019855128,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338788762915090944": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 2.9158305738196133,
+          "level_flag": true,
+          "orientation_unconstrained": false
+        },
+        "5338789145214113024": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00016302833462557758,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338791000630015744": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0007642423772827533,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338791447306660992": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338791477327736704": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.004223260342723645,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338791550385912064": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338791717845903744": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0005976682234864697,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338791756544299776": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 1.7761359666550975e-05,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338792409379316096": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338792546818310528": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.08108212348656475,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338792856055937152": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.35910938857789504,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338792856055941504": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338792890415684736": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.27526734365777517,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338792890415688064": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.008816325884723314,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338792890415689216": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.27328472362450634,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338792890415692416": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.007356487460255051,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338792890425693696": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 3.9344113383729247,
+          "level_flag": true,
+          "orientation_unconstrained": false
+        },
+        "5338792989158388480": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.031699449090472974,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338792993494922496": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338793749409013376": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338794780201132160": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00055727027439538,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338795742274087808": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 1.7197140015573654e-05,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338795806654765184": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.1253733779109837,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338795810964650624": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 4.633023756685914,
+          "level_flag": true,
+          "orientation_unconstrained": false
+        },
+        "5338795841014503168": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.051441003508925845,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338795845353184000": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 1.3039130508513386,
+          "level_flag": true,
+          "orientation_unconstrained": false
+        },
+        "5338795982792184192": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.007031794519444693,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338796425130055552": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.005171839088157872,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338796459489792896": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 5.368362035659238e-05,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338796528209268992": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0005553028113423093,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338797112324817664": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.01942862907926588,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338797494620915072": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0004958521846646316,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338801136753348096": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338801201136304896": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338802030078626944": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.8994745278114057,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338802030106436864": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 1.117975945139485,
+          "level_flag": true,
+          "orientation_unconstrained": false
+        },
+        "5338802442423331200": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338802476783051904": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338802476783255680": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0014890441341054578,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338802511142805376": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.04045403513813117,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338802511142813952": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.27971208986967205,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338802511142994816": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.20469500171157337,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338802511142995328": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338802614222047616": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0008628375667933522,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338802678604953216": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.010884604178315644,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338802682941482880": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.11348849595786371,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338802682941494400": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.01244488811605505,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338802717301236864": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338802717301249920": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338877346641589248": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0016649044326145744,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338877999483985280": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0035591736705844414,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338878957221586432": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.001150712937746264,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338880610816866560": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338881675968598912": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.004844237165483127,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338882088285509888": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338882260084087936": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338883497034801536": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "5338883527067228800": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338883531401937280": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338883565754281344": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338883565754285056": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338883595786387840": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338883703193263616": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338884149869909632": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.006207875043460266,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338884149869920768": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.5752116845767297,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338884252949138560": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.005414650546526151,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338884252949140480": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.05401086402913264,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338884321668521088": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338884356028275968": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338884871424414848": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338884905784156544": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0001963623254031491,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338884905784163328": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338884935816059392": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0012685792357442337,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5338884940143880320": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 5.927243902142016,
+          "level_flag": true,
+          "orientation_unconstrained": false
+        },
+        "5338884940143890176": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.13747858726484058,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        }
+      },
+      "controls": {
+        "5338697851393153152": {
+          "reference": "5338787152338870272",
+          "comparison_groups": [
+            [
+              "5338697713954174848",
+              "5338691765367952640",
+              "5338690734575801728",
+              "5338691426121648896"
+            ],
+            [
+              "5338878957221586432",
+              "5338696477003620096",
+              "5338690567128204160",
+              "5338690635819493120",
+              "5338696373924345600"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "5338698224998844032",
+              "separation_arcsec": 38.16438214591467,
+              "g": 12.240136
+            },
+            {
+              "star": "5338697851393157376",
+              "separation_arcsec": 9.634113005531006,
+              "g": 13.629571
+            },
+            {
+              "star": "5338697782673656192",
+              "separation_arcsec": 55.26503791277649,
+              "g": 13.861242
+            },
+            {
+              "star": "5338697610874974720",
+              "separation_arcsec": 49.325197590725494,
+              "g": 13.8908
+            },
+            {
+              "star": "5338697851393160448",
+              "separation_arcsec": 20.340207979615478,
+              "g": 13.966452
+            }
+          ]
+        },
+        "5338574328136835840": {
+          "reference": "5338580993926724992",
+          "comparison_groups": [
+            [
+              "5338587002530150016",
+              "5338587449206749824",
+              "5338581612402104320",
+              "5338587625356909952"
+            ],
+            [
+              "5338581818560522496",
+              "5338584292461624320",
+              "5338589721301051392",
+              "5338558728814042496",
+              "5338593015485448192"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "5338574529945128320",
+              "separation_arcsec": 44.212592310218966,
+              "g": 11.680416
+            },
+            {
+              "star": "5338574568654998016",
+              "separation_arcsec": 55.82960223293727,
+              "g": 12.806195
+            },
+            {
+              "star": "5338574568655001344",
+              "separation_arcsec": 49.04534782369991,
+              "g": 12.846017
+            },
+            {
+              "star": "5338574362496583680",
+              "separation_arcsec": 50.31427345115554,
+              "g": 13.133139
+            },
+            {
+              "star": "5338568654430556928",
+              "separation_arcsec": 59.99910099160517,
+              "g": 13.314743
+            },
+            {
+              "star": "5338574328136840576",
+              "separation_arcsec": 33.99627667507073,
+              "g": 14.336413
+            },
+            {
+              "star": "5338574358147138560",
+              "separation_arcsec": 11.758989165458464,
+              "g": 14.625134
+            },
+            {
+              "star": "5338574328136836608",
+              "separation_arcsec": 9.891592447441033,
+              "g": 14.78863
+            },
+            {
+              "star": "5338568452620893952",
+              "separation_arcsec": 50.06929091636892,
+              "g": 15.133651
+            }
+          ]
+        },
+        "5338785228193367296": {
+          "reference": "5338791550385912064",
+          "comparison_groups": [
+            [
+              "5338784983337183104",
+              "5338781998377966080",
+              "5338785395654045056",
+              "5338785361296023936"
+            ],
+            [
+              "5338787663396770432",
+              "5338781856600995584",
+              "5338781964018241152",
+              "5338786327705012736",
+              "5338779829378293504"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "5338785262553124736",
+              "separation_arcsec": 44.78687862284876,
+              "g": 11.534496
+            },
+            {
+              "star": "5338785125114134656",
+              "separation_arcsec": 40.56670628568279,
+              "g": 12.685053
+            },
+            {
+              "star": "5338785228193362944",
+              "separation_arcsec": 16.211694753989367,
+              "g": 13.305038
+            },
+            {
+              "star": "5338785228193369216",
+              "separation_arcsec": 8.228059568100177,
+              "g": 13.770747
+            },
+            {
+              "star": "5338785056394694400",
+              "separation_arcsec": 56.845785834035205,
+              "g": 14.339017
+            },
+            {
+              "star": "5338785262553125120",
+              "separation_arcsec": 33.82059182012571,
+              "g": 14.61771
+            },
+            {
+              "star": "5338785056394703872",
+              "separation_arcsec": 53.87436411519093,
+              "g": 14.777597
+            },
+            {
+              "star": "5338785296912836992",
+              "separation_arcsec": 37.63274869556792,
+              "g": 14.79907
+            }
+          ]
+        },
+        "5338779661915232512": {
+          "reference": "5338764440557338368",
+          "comparison_groups": [
+            [
+              "5338779799354248960",
+              "5338791477327736704",
+              "5338779387037325824",
+              "5338779829378293504"
+            ],
+            [
+              "5338791717845903744",
+              "5338785361296023936",
+              "5338791756544299776",
+              "5338785395654045056",
+              "5338797494620915072"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "5338779283958091648",
+              "separation_arcsec": 40.73184246172976,
+              "g": 11.227412
+            },
+            {
+              "star": "5338791000630015744",
+              "separation_arcsec": 46.7180875852316,
+              "g": 13.846564
+            },
+            {
+              "star": "5338779657579425536",
+              "separation_arcsec": 29.016604783055453,
+              "g": 14.222042
+            },
+            {
+              "star": "5338791447306660992",
+              "separation_arcsec": 55.118893152582096,
+              "g": 14.432929
+            },
+            {
+              "star": "5338779661915239296",
+              "separation_arcsec": 14.38060592308264,
+              "g": 14.955341
+            },
+            {
+              "star": "5338779691939199104",
+              "separation_arcsec": 53.37326838011058,
+              "g": 15.236833
+            },
+            {
+              "star": "5338779283958105600",
+              "separation_arcsec": 43.847592374653495,
+              "g": 15.340475
+            }
+          ]
+        },
+        "5338742690841117568": {
+          "reference": "5338764440557338368",
+          "comparison_groups": [
+            [
+              "5338743652913496704",
+              "5338749322271050240",
+              "5338746637869200256",
+              "5338744370126467072"
+            ],
+            [
+              "5338746779650497152",
+              "5338756228579349504",
+              "5338748257119275392",
+              "5338747221985145216",
+              "5338748012259149824"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "5338742514700791936",
+              "separation_arcsec": 57.68360133130749,
+              "g": 12.709908
+            },
+            {
+              "star": "5338742622121367168",
+              "separation_arcsec": 44.78016353067498,
+              "g": 14.415809
+            },
+            {
+              "star": "5338742587761620608",
+              "separation_arcsec": 14.973440240779638,
+              "g": 14.568374
+            },
+            {
+              "star": "5338742686499519232",
+              "separation_arcsec": 32.084287848076464,
+              "g": 14.57232
+            },
+            {
+              "star": "5338742690840844928",
+              "separation_arcsec": 29.17681329584072,
+              "g": 14.791205
+            },
+            {
+              "star": "5338742725200605184",
+              "separation_arcsec": 58.91418523560281,
+              "g": 14.893606
+            },
+            {
+              "star": "5338742690840855040",
+              "separation_arcsec": 42.04944585382055,
+              "g": 14.983056
+            },
+            {
+              "star": "5338742725200599424",
+              "separation_arcsec": 46.127216668316905,
+              "g": 14.997583
+            },
+            {
+              "star": "5338742587761616128",
+              "separation_arcsec": 34.82058305468746,
+              "g": 15.175824
+            },
+            {
+              "star": "5338742690840851584",
+              "separation_arcsec": 32.77299334841534,
+              "g": 15.468572
+            },
+            {
+              "star": "5338742587761614464",
+              "separation_arcsec": 36.69987966162422,
+              "g": 15.593324
+            }
+          ]
+        },
+        "5338684863411723520": {
+          "reference": "5338587827164839552",
+          "comparison_groups": [
+            [
+              "5338685172649144192",
+              "5338684000067439232",
+              "5338684107497491968",
+              "5338684554173771392"
+            ],
+            [
+              "5338684279296120576",
+              "5338590717733298432",
+              "5338688196306127872",
+              "5338688265025613952",
+              "5338686924995888768"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "5338684897771469312",
+              "separation_arcsec": 52.3880058879539,
+              "g": 11.864787
+            },
+            {
+              "star": "5338684657253030784",
+              "separation_arcsec": 57.54865138013012,
+              "g": 14.545887
+            },
+            {
+              "star": "5338684794692248576",
+              "separation_arcsec": 41.49851284717106,
+              "g": 14.621712
+            },
+            {
+              "star": "5338684829051736576",
+              "separation_arcsec": 24.006436091143286,
+              "g": 14.983198
+            },
+            {
+              "star": "5338684794692248192",
+              "separation_arcsec": 56.62154413539587,
+              "g": 15.25854
+            },
+            {
+              "star": "5338684897771557632",
+              "separation_arcsec": 54.18332542294331,
+              "g": 15.347307
+            }
+          ]
+        },
+        "5338785365632194944": {
+          "reference": "5338787495936264960",
+          "comparison_groups": [
+            [
+              "5338785361296023936",
+              "5338785395654045056",
+              "5338779799354248960",
+              "5338779387037325824"
+            ],
+            [
+              "5338779829378293504",
+              "5338797494620915072",
+              "5338781856600995584",
+              "5338784983337183104",
+              "5338781998377966080"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "5338785395654045056",
+              "separation_arcsec": 43.98511410361499,
+              "g": 11.938585
+            },
+            {
+              "star": "5338779485780721408",
+              "separation_arcsec": 50.40881414260872,
+              "g": 12.382681
+            },
+            {
+              "star": "5338785361296023936",
+              "separation_arcsec": 19.457928796242665,
+              "g": 12.900262
+            },
+            {
+              "star": "5338785498735050112",
+              "separation_arcsec": 56.25520557759702,
+              "g": 14.058682
+            },
+            {
+              "star": "5338784644077716992",
+              "separation_arcsec": 45.25078563414783,
+              "g": 14.37728
+            },
+            {
+              "star": "5338779490116618496",
+              "separation_arcsec": 42.520442381806845,
+              "g": 14.524739
+            },
+            {
+              "star": "5338785399991950208",
+              "separation_arcsec": 31.74426551508883,
+              "g": 14.537042
+            },
+            {
+              "star": "5338779490116616064",
+              "separation_arcsec": 53.24427159117621,
+              "g": 15.083056
+            },
+            {
+              "star": "5338779554500234752",
+              "separation_arcsec": 44.74811147729124,
+              "g": 15.379288
+            },
+            {
+              "star": "5338779490116614656",
+              "separation_arcsec": 58.18231457796549,
+              "g": 15.393293
+            },
+            {
+              "star": "5338785399991944704",
+              "separation_arcsec": 17.46847093507258,
+              "g": 15.51102
+            },
+            {
+              "star": "5338785399991945472",
+              "separation_arcsec": 28.270193117575033,
+              "g": 15.788579
+            }
+          ]
+        },
+        "5338685722405223296": {
+          "reference": "5338762722570302464",
+          "comparison_groups": [
+            [
+              "5338684107497491968",
+              "5338687062434876544",
+              "5338685172649144192",
+              "5338684000067439232"
+            ],
+            [
+              "5338687058084138112",
+              "5338687268593303808",
+              "5338693075389458688",
+              "5338686924995888768",
+              "5338688196306127872"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "5338685756764966528",
+              "separation_arcsec": 49.712447366456686,
+              "g": 14.206742
+            },
+            {
+              "star": "5338685722405219584",
+              "separation_arcsec": 22.472844645548513,
+              "g": 14.64702
+            },
+            {
+              "star": "5338685825484439296",
+              "separation_arcsec": 59.05252733488031,
+              "g": 14.865357
+            },
+            {
+              "star": "5338685756764963456",
+              "separation_arcsec": 14.814490938718093,
+              "g": 15.089621
+            }
+          ]
+        },
+        "5338788732887067904": {
+          "reference": "5338764440557338368",
+          "comparison_groups": [
+            [
+              "5338788728548680064",
+              "5338788762908417024",
+              "5338788694188940672",
+              "5338777050574820992"
+            ],
+            [
+              "5338753445440016512",
+              "5338765398286329344",
+              "5338789145214113024",
+              "5338765402630132096",
+              "5338766158544384896"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "5338765265191219328",
+              "separation_arcsec": 49.689239855510976,
+              "g": 9.828217
+            },
+            {
+              "star": "5338788694188940672",
+              "separation_arcsec": 37.832917757739295,
+              "g": 11.362786
+            },
+            {
+              "star": "5338788762908417024",
+              "separation_arcsec": 19.646209696000323,
+              "g": 11.755698
+            },
+            {
+              "star": "5338788728548680064",
+              "separation_arcsec": 16.05334857250986,
+              "g": 12.412354
+            },
+            {
+              "star": "5338765265152955136",
+              "separation_arcsec": 48.58856288077702,
+              "g": 12.966374
+            },
+            {
+              "star": "5338788762915090944",
+              "separation_arcsec": 23.146863819630486,
+              "g": 13.416793
+            },
+            {
+              "star": "5338765260848536064",
+              "separation_arcsec": 56.667974571986456,
+              "g": 13.784337
+            },
+            {
+              "star": "5338788664167587712",
+              "separation_arcsec": 45.64095281231599,
+              "g": 14.261066
+            },
+            {
+              "star": "5338788698527336960",
+              "separation_arcsec": 23.966237803675547,
+              "g": 14.51802
+            },
+            {
+              "star": "5338788698527354368",
+              "separation_arcsec": 45.744384658055246,
+              "g": 14.824587
+            },
+            {
+              "star": "5338788732897235200",
+              "separation_arcsec": 26.203293067909634,
+              "g": 14.847835
+            },
+            {
+              "star": "5338788664167589760",
+              "separation_arcsec": 27.719463262907144,
+              "g": 14.873803
+            }
+          ]
+        },
+        "5338802511142805376": {
+          "reference": "5338764440557338368",
+          "comparison_groups": [
+            [
+              "5338802030078626944",
+              "5338802030106436864",
+              "5338801136753348096",
+              "5338797112324817664"
+            ],
+            [
+              "5338795982792184192",
+              "5338796528209268992",
+              "5338795742274087808",
+              "5338796459489792896",
+              "5338796425130055552"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "5338802717301236864",
+              "separation_arcsec": 24.758187608274916,
+              "g": 11.034446
+            },
+            {
+              "star": "5338802678604953216",
+              "separation_arcsec": 42.02079762574794,
+              "g": 13.282191
+            },
+            {
+              "star": "5338802511142995328",
+              "separation_arcsec": 39.160997352275274,
+              "g": 13.539294
+            },
+            {
+              "star": "5338802442423331200",
+              "separation_arcsec": 55.13029619833198,
+              "g": 14.3288
+            },
+            {
+              "star": "5338802682941482880",
+              "separation_arcsec": 42.43357529246573,
+              "g": 14.554865
+            },
+            {
+              "star": "5338802614222047616",
+              "separation_arcsec": 59.67019467825597,
+              "g": 14.670437
+            },
+            {
+              "star": "5338802511142994816",
+              "separation_arcsec": 34.61130036455484,
+              "g": 15.098584
+            },
+            {
+              "star": "5338802511142813952",
+              "separation_arcsec": 41.171121511785834,
+              "g": 15.268089
+            },
+            {
+              "star": "5338802682941494400",
+              "separation_arcsec": 47.72900940437473,
+              "g": 15.302739
+            },
+            {
+              "star": "5338802476783051904",
+              "separation_arcsec": 36.74651686899856,
+              "g": 15.443688
+            },
+            {
+              "star": "5338802717301249920",
+              "separation_arcsec": 52.35414974688841,
+              "g": 15.822351
+            },
+            {
+              "star": "5338802476783255680",
+              "separation_arcsec": 37.96521759343309,
+              "g": 16.02764
+            }
+          ]
+        },
+        "5338792890415688064": {
+          "reference": "5338787495936264960",
+          "comparison_groups": [
+            [
+              "5338792409379316096",
+              "5338795982792184192",
+              "5338792546818310528",
+              "5338795742274087808"
+            ],
+            [
+              "5338793749409013376",
+              "5338796528209268992",
+              "5338791756544299776",
+              "5338802030078626944",
+              "5338802030106436864"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "5338795841014503168",
+              "separation_arcsec": 52.67046282315805,
+              "g": 12.153456
+            },
+            {
+              "star": "5338795806654765184",
+              "separation_arcsec": 36.26229846362347,
+              "g": 12.639971
+            },
+            {
+              "star": "5338792890415692416",
+              "separation_arcsec": 25.32184551549306,
+              "g": 13.284493
+            },
+            {
+              "star": "5338795845353184000",
+              "separation_arcsec": 47.93840604493226,
+              "g": 13.90838
+            },
+            {
+              "star": "5338792890415689216",
+              "separation_arcsec": 12.44500471753978,
+              "g": 14.456158
+            },
+            {
+              "star": "5338795810964650624",
+              "separation_arcsec": 35.090722705272306,
+              "g": 14.599545
+            },
+            {
+              "star": "5338792993494922496",
+              "separation_arcsec": 45.46003898122521,
+              "g": 14.931231
+            },
+            {
+              "star": "5338792890425693696",
+              "separation_arcsec": 13.076705882573512,
+              "g": 15.949387
+            },
+            {
+              "star": "5338792890415684736",
+              "separation_arcsec": 17.308810005825244,
+              "g": 15.994924
+            },
+            {
+              "star": "5338792989158388480",
+              "separation_arcsec": 46.17736571372736,
+              "g": 16.011358
+            },
+            {
+              "star": "5338792856055937152",
+              "separation_arcsec": 22.875245362501843,
+              "g": 16.019922
+            },
+            {
+              "star": "5338792856055941504",
+              "separation_arcsec": 40.96515202003614,
+              "g": 16.40612
+            }
+          ]
+        },
+        "5338743927791689088": {
+          "reference": "5338744511907062528",
+          "comparison_groups": [
+            [
+              "5338743652913496704",
+              "5338756228579349504",
+              "5338744370126467072",
+              "5338750657959141376"
+            ],
+            [
+              "5338750627941105152",
+              "5338749322271050240",
+              "5338757465529978752",
+              "5338762585131658880",
+              "5338757534249464448"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "5338743854730394240",
+              "separation_arcsec": 34.47963628581415,
+              "g": 11.536375
+            },
+            {
+              "star": "5338743962151152640",
+              "separation_arcsec": 47.97047740938872,
+              "g": 13.337319
+            },
+            {
+              "star": "5338743927791398656",
+              "separation_arcsec": 23.532632790096375,
+              "g": 14.078017
+            },
+            {
+              "star": "5338743893431670784",
+              "separation_arcsec": 46.19693612983913,
+              "g": 14.229874
+            },
+            {
+              "star": "5338743893431960320",
+              "separation_arcsec": 37.14534266583254,
+              "g": 14.324896
+            },
+            {
+              "star": "5338743927791405696",
+              "separation_arcsec": 39.459968042270255,
+              "g": 14.331302
+            },
+            {
+              "star": "5338743859071924992",
+              "separation_arcsec": 54.81902652473111,
+              "g": 15.495548
+            },
+            {
+              "star": "5338743859025910400",
+              "separation_arcsec": 28.17938846017299,
+              "g": 15.500727
+            },
+            {
+              "star": "5338743859071922944",
+              "separation_arcsec": 23.986749891227724,
+              "g": 15.790957
+            },
+            {
+              "star": "5338754197011946240",
+              "separation_arcsec": 57.85908808463638,
+              "g": 16.07569
+            },
+            {
+              "star": "5338743893431675648",
+              "separation_arcsec": 55.77062395489959,
+              "g": 16.087896
+            },
+            {
+              "star": "5338743962151164416",
+              "separation_arcsec": 51.077375088993215,
+              "g": 16.094852
+            }
+          ]
+        },
+        "5338584223742285568": {
+          "reference": "5338794780201132160",
+          "comparison_groups": [
+            [
+              "5338584292461624320",
+              "5338581818560522496",
+              "5338581612402104320",
+              "5338587449206749824"
+            ],
+            [
+              "5338558728814042496",
+              "5338583394757250560",
+              "5338587625356909952",
+              "5338771106340014848",
+              "5338771175059505920"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "5338582677553874944",
+              "separation_arcsec": 54.888909887298645,
+              "g": 12.400455
+            },
+            {
+              "star": "5338584223742111232",
+              "separation_arcsec": 20.854568164928175,
+              "g": 13.339048
+            },
+            {
+              "star": "5338584223742286080",
+              "separation_arcsec": 15.271041400035582,
+              "g": 14.380559
+            },
+            {
+              "star": "5338584189382396416",
+              "separation_arcsec": 47.29236514453195,
+              "g": 14.411866
+            },
+            {
+              "star": "5338584189382392960",
+              "separation_arcsec": 57.194855355167725,
+              "g": 14.439971
+            },
+            {
+              "star": "5338582746273343360",
+              "separation_arcsec": 55.183276952726985,
+              "g": 14.607688
+            },
+            {
+              "star": "5338584189382387968",
+              "separation_arcsec": 53.44640068274908,
+              "g": 14.657527
+            },
+            {
+              "star": "5338584155022635648",
+              "separation_arcsec": 15.364944890732662,
+              "g": 15.214943
+            },
+            {
+              "star": "5338582746273353728",
+              "separation_arcsec": 36.63220937738428,
+              "g": 15.401313
+            },
+            {
+              "star": "5338584189382548352",
+              "separation_arcsec": 18.302308411810024,
+              "g": 15.410334
+            },
+            {
+              "star": "5338584155022636800",
+              "separation_arcsec": 28.417918282850387,
+              "g": 15.47524
+            },
+            {
+              "star": "5338582746273533824",
+              "separation_arcsec": 53.42770292490278,
+              "g": 15.617413
+            }
+          ]
+        },
+        "5338697576515423872": {
+          "reference": "5338762722570302464",
+          "comparison_groups": [
+            [
+              "5338697713954174848",
+              "5338691765367952640",
+              "5338690734575801728",
+              "5338696477003620096"
+            ],
+            [
+              "5338691426121648896",
+              "5338690567128204160",
+              "5338690635819493120",
+              "5338696373924345600",
+              "5338878957221586432"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "5338697542155492480",
+              "separation_arcsec": 57.17854989009626,
+              "g": 10.967896
+            },
+            {
+              "star": "5338697576515252608",
+              "separation_arcsec": 32.05105406377497,
+              "g": 14.082214
+            },
+            {
+              "star": "5338697954472387328",
+              "separation_arcsec": 56.07988465810939,
+              "g": 14.932376
+            },
+            {
+              "star": "5338697645234723584",
+              "separation_arcsec": 53.67025320415196,
+              "g": 15.130704
+            },
+            {
+              "star": "5338697542155493888",
+              "separation_arcsec": 31.007359110744286,
+              "g": 15.651506
+            },
+            {
+              "star": "5338697576515245696",
+              "separation_arcsec": 27.39712719219153,
+              "g": 15.705884
+            },
+            {
+              "star": "5338697954472549760",
+              "separation_arcsec": 45.22327532348977,
+              "g": 15.907761
+            },
+            {
+              "star": "5338697610874972544",
+              "separation_arcsec": 56.648124555582854,
+              "g": 15.949108
+            },
+            {
+              "star": "5338697950120931712",
+              "separation_arcsec": 46.3369222278064,
+              "g": 16.306133
+            },
+            {
+              "star": "5338697610874966784",
+              "separation_arcsec": 52.80355659429364,
+              "g": 16.61241
+            },
+            {
+              "star": "5338697576515256192",
+              "separation_arcsec": 32.40707597484354,
+              "g": 16.621094
+            }
+          ]
+        },
+        "5338757018853318784": {
+          "reference": "5338762722570302464",
+          "comparison_groups": [
+            [
+              "5338757431175530112",
+              "5338757465529978752",
+              "5338757534249464448",
+              "5338762585131658880"
+            ],
+            [
+              "5338756228579349504",
+              "5338763581563761280",
+              "5338750657959141376",
+              "5338763856441664256",
+              "5338750627941105152"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "5338756980150963200",
+              "separation_arcsec": 44.9868289468396,
+              "g": 12.956879
+            },
+            {
+              "star": "5338757328090984064",
+              "separation_arcsec": 52.745195382174664,
+              "g": 13.628963
+            },
+            {
+              "star": "5338756950133845376",
+              "separation_arcsec": 15.924887426857516,
+              "g": 13.839418
+            },
+            {
+              "star": "5338756984493564800",
+              "separation_arcsec": 29.58250524974084,
+              "g": 14.011266
+            },
+            {
+              "star": "5338757328090986240",
+              "separation_arcsec": 54.99413002626052,
+              "g": 14.888206
+            },
+            {
+              "star": "5338757018853322624",
+              "separation_arcsec": 28.984062806917255,
+              "g": 15.090657
+            },
+            {
+              "star": "5338757328090988416",
+              "separation_arcsec": 50.42469438126127,
+              "g": 15.349082
+            },
+            {
+              "star": "5338757014510715776",
+              "separation_arcsec": 27.119554100373595,
+              "g": 15.360094
+            },
+            {
+              "star": "5338756950133845120",
+              "separation_arcsec": 11.276454904895713,
+              "g": 15.362032
+            },
+            {
+              "star": "5338757328090982784",
+              "separation_arcsec": 37.36034769202144,
+              "g": 15.675818
+            },
+            {
+              "star": "5338756984493549184",
+              "separation_arcsec": 53.21502800728187,
+              "g": 15.895988
+            },
+            {
+              "star": "5338756915774087552",
+              "separation_arcsec": 40.33542791390874,
+              "g": 16.059242
+            }
+          ]
+        },
+        "5338691391761919360": {
+          "reference": "5338762722570302464",
+          "comparison_groups": [
+            [
+              "5338690734575801728",
+              "5338690567128204160",
+              "5338690635819493120",
+              "5338691426121648896"
+            ],
+            [
+              "5338691009453709056",
+              "5338691013804750208",
+              "5338691765367952640",
+              "5338690150486137088",
+              "5338696373924345600"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "5338690601487924224",
+              "separation_arcsec": 39.79882411065705,
+              "g": 10.661751
+            },
+            {
+              "star": "5338690734575801728",
+              "separation_arcsec": 57.80944848322585,
+              "g": 12.29623
+            },
+            {
+              "star": "5338691391761924480",
+              "separation_arcsec": 58.924588562526836,
+              "g": 12.937432
+            },
+            {
+              "star": "5338691391762067456",
+              "separation_arcsec": 12.562863554259204,
+              "g": 13.998978
+            },
+            {
+              "star": "5338691494841148544",
+              "separation_arcsec": 52.17399135657228,
+              "g": 14.197213
+            },
+            {
+              "star": "5338691353051141888",
+              "separation_arcsec": 17.27786512085017,
+              "g": 14.816115
+            },
+            {
+              "star": "5338691391761920256",
+              "separation_arcsec": 29.228349113768395,
+              "g": 15.006689
+            },
+            {
+              "star": "5338690601487926912",
+              "separation_arcsec": 44.591009997777654,
+              "g": 15.029963
+            },
+            {
+              "star": "5338690635847676800",
+              "separation_arcsec": 37.50925453729739,
+              "g": 15.067259
+            },
+            {
+              "star": "5338691490490101248",
+              "separation_arcsec": 55.723300565723676,
+              "g": 15.125086
+            },
+            {
+              "star": "5338691357402166528",
+              "separation_arcsec": 38.60826452467135,
+              "g": 15.20506
+            },
+            {
+              "star": "5338690738926903168",
+              "separation_arcsec": 43.652747914432766,
+              "g": 15.463183
+            }
+          ]
+        },
+        "5338884871424414848": {
+          "reference": "5338880610816866560",
+          "comparison_groups": [
+            [
+              "5338882260084087936",
+              "5338881675968598912",
+              "5338877999483985280",
+              "5338787972634414592"
+            ],
+            [
+              "5338878957221586432",
+              "5338801136753348096",
+              "5338787663396770432",
+              "5338697713954174848",
+              "5338786327705012736"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "5338884935816059392",
+              "separation_arcsec": 46.016472175134105,
+              "g": 12.042881
+            },
+            {
+              "star": "5338884252949138560",
+              "separation_arcsec": 51.138782981520144,
+              "g": 13.597853
+            },
+            {
+              "star": "5338884905784156544",
+              "separation_arcsec": 30.98731311949631,
+              "g": 14.286368
+            },
+            {
+              "star": "5338884940143890176",
+              "separation_arcsec": 57.71414994649167,
+              "g": 14.971771
+            },
+            {
+              "star": "5338884252949140480",
+              "separation_arcsec": 53.46896500312072,
+              "g": 15.071529
+            },
+            {
+              "star": "5338884905784163328",
+              "separation_arcsec": 29.752133484159042,
+              "g": 15.847831
+            },
+            {
+              "star": "5338884149869909632",
+              "separation_arcsec": 42.29149639422565,
+              "g": 16.161224
+            },
+            {
+              "star": "5338884940143880320",
+              "separation_arcsec": 54.71066084934039,
+              "g": 16.6298
+            },
+            {
+              "star": "5338884149869920768",
+              "separation_arcsec": 42.27949049804799,
+              "g": 16.717361
+            }
+          ]
+        },
+        "5338761623058270976": {
+          "reference": "5338760317393543424",
+          "comparison_groups": [
+            [
+              "5338763856441664256",
+              "5338764200039086848",
+              "5338763581563761280",
+              "5338757431175530112"
+            ],
+            [
+              "5338757534249464448",
+              "5338757465529978752",
+              "5338769319640268032",
+              "5338765570085025408",
+              "5338769487095188224"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "5338761623058278016",
+              "separation_arcsec": 52.05724830260001,
+              "g": 11.153988
+            },
+            {
+              "star": "5338761485619286144",
+              "separation_arcsec": 58.95220194178405,
+              "g": 12.35668
+            },
+            {
+              "star": "5338761623058391936",
+              "separation_arcsec": 27.566655608461012,
+              "g": 13.443529
+            },
+            {
+              "star": "5338761382540090112",
+              "separation_arcsec": 46.43416751547517,
+              "g": 13.560268
+            },
+            {
+              "star": "5338761623058270208",
+              "separation_arcsec": 40.49644258551617,
+              "g": 14.588069
+            },
+            {
+              "star": "5338761416899846016",
+              "separation_arcsec": 51.68553963581881,
+              "g": 14.70228
+            },
+            {
+              "star": "5338761588698511360",
+              "separation_arcsec": 44.29409168907728,
+              "g": 14.922102
+            },
+            {
+              "star": "5338761623058391680",
+              "separation_arcsec": 19.230241132347455,
+              "g": 15.050409
+            },
+            {
+              "star": "5338762001015412480",
+              "separation_arcsec": 58.997913389484005,
+              "g": 15.445767
+            },
+            {
+              "star": "5338761588698651648",
+              "separation_arcsec": 30.00618271240236,
+              "g": 15.731327
+            },
+            {
+              "star": "5338761794856998272",
+              "separation_arcsec": 58.948883999793416,
+              "g": 15.766428
+            },
+            {
+              "star": "5338761794856978432",
+              "separation_arcsec": 34.530717102423836,
+              "g": 15.852706
+            }
+          ]
+        },
+        "5338883565754285056": {
+          "reference": "5338801201136304896",
+          "comparison_groups": [
+            [
+              "5338881675968598912",
+              "5338882260084087936",
+              "5338877999483985280",
+              "5338787972634414592"
+            ],
+            [
+              "5338787663396770432",
+              "5338878957221586432",
+              "5338786327705012736",
+              "5338877346641589248",
+              "5338801136753348096"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "5338884356028275968",
+              "separation_arcsec": 50.687025032925014,
+              "g": 14.395462
+            },
+            {
+              "star": "5338883531401937280",
+              "separation_arcsec": 52.171322459212945,
+              "g": 14.89055
+            },
+            {
+              "star": "5338883497034801536",
+              "separation_arcsec": 54.960633140109174,
+              "g": 15.510705
+            },
+            {
+              "star": "5338882088285509888",
+              "separation_arcsec": 54.50445367214264,
+              "g": 15.919348
+            },
+            {
+              "star": "5338884321668521088",
+              "separation_arcsec": 45.31406788688924,
+              "g": 16.152853
+            },
+            {
+              "star": "5338883565754281344",
+              "separation_arcsec": 17.472030594787793,
+              "g": 16.158745
+            },
+            {
+              "star": "5338883703193263616",
+              "separation_arcsec": 51.24582507593427,
+              "g": 16.703596
+            },
+            {
+              "star": "5338883595786387840",
+              "separation_arcsec": 20.492947488201274,
+              "g": 16.792215
+            },
+            {
+              "star": "5338883527067228800",
+              "separation_arcsec": 36.688370046121484,
+              "g": 16.890825
+            }
+          ]
+        },
+        "5338378443256889216": {
+          "reference": "5338752723885294336",
+          "comparison_groups": [
+            [
+              "5338743652913496704",
+              "5338756228579349504",
+              "5338744370126467072",
+              "5338757465529978752"
+            ],
+            [
+              "5338757431175530112",
+              "5338757534249464448",
+              "5338750657959141376",
+              "5338762585131658880",
+              "5338750627941105152"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "5338378237105535488",
+              "separation_arcsec": 37.43698516456653,
+              "g": 14.270735
+            },
+            {
+              "star": "5338753754677970560",
+              "separation_arcsec": 55.62356383831117,
+              "g": 14.394742
+            },
+            {
+              "star": "5338378443256900224",
+              "separation_arcsec": 40.94479923255326,
+              "g": 15.940207
+            },
+            {
+              "star": "5338378202738714752",
+              "separation_arcsec": 52.49474993061249,
+              "g": 16.534863
+            },
+            {
+              "star": "5338378408897136512",
+              "separation_arcsec": 48.16381333118766,
+              "g": 16.769518
+            },
+            {
+              "star": "5338753750335249792",
+              "separation_arcsec": 55.43993952068555,
+              "g": 16.833815
+            },
+            {
+              "star": "5338378408897144832",
+              "separation_arcsec": 26.967360901458648,
+              "g": 16.929865
+            }
+          ]
+        },
+        "5338587827164839552": {
+          "reference": "5338762722570302464",
+          "comparison_groups": [
+            [
+              "5338581818560522496",
+              "5338587625356909952",
+              "5338587449206749824",
+              "5338581612402104320"
+            ],
+            [
+              "5338589721301051392",
+              "5338584292461624320",
+              "5338587002530150016",
+              "5338593015485448192",
+              "5338592092122692224"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "5338587934594549248",
+              "separation_arcsec": 33.099664447672744,
+              "g": 13.942355
+            },
+            {
+              "star": "5338587900234821376",
+              "separation_arcsec": 57.07879811601789,
+              "g": 13.955417
+            },
+            {
+              "star": "5338587865875073536",
+              "separation_arcsec": 59.9915305305094,
+              "g": 14.87529
+            },
+            {
+              "star": "5338587797155824256",
+              "separation_arcsec": 51.205429172333396,
+              "g": 14.981097
+            },
+            {
+              "star": "5338587934594558848",
+              "separation_arcsec": 58.79826201740474,
+              "g": 15.070454
+            },
+            {
+              "star": "5338587865875305088",
+              "separation_arcsec": 34.98571369801596,
+              "g": 15.300948
+            },
+            {
+              "star": "5338587762796088576",
+              "separation_arcsec": 26.86953240574776,
+              "g": 15.580824
+            }
+          ]
+        }
+      },
+      "source_metadata": {
+        "images.csv": "2443afebf1cea34beaf432e926bf12e76a67a4e59fb768548d460da6da049863",
+        "gaia.csv": "dc20d507990732bef923a6c32f49988d84630c218510b906e7b602bfbc071b29"
+      },
+      "raw_array_shapes": {
+        "relative": [
+          9031,
+          68113
+        ],
+        "raw_flux": [
+          9246,
+          2,
+          68113
+        ],
+        "xs": [
+          9246,
+          68113
+        ],
+        "ys": [
+          9246,
+          68113
+        ]
+      },
+      "source_image_rows": 9031,
+      "kept_image_rows": 8132,
+      "input_was_chronological": false
+    },
+    {
+      "field": "V3721Oph",
+      "run": "2018-2019-2020",
+      "status": "exported",
+      "file": "V3721Oph_2018-2019-2020_images.npz",
+      "candidate_stars": [
+        "4477892083444444544",
+        "4477856216181038336",
+        "4477979327126092160",
+        "4478273205966098816",
+        "4477859995751964416"
+      ],
+      "quality": {
+        "4477105215383163776": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477105589032913920": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.04055765963743297,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477131431863966848": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477855219748629120": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477856211873586048": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477856216181038336": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00019296101280593452,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477856250540223872": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477856521111228416": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477857212612995072": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0027439781399833264,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477857728009074560": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477859411636391168": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477859441688987520": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0016578430069448104,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477859755233754368": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00018349759512549434,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477859823953252096": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477859927032477184": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477859957086347520": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477859995751964416": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477859995751971328": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477860030111699968": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477860648587294464": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477861473220691840": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477871231390395136": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0016126691420986366,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477871501957151616": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 8.987141462997461e-05,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477871776836463616": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477872056020190336": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477874388175166208": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.056179445177862886,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477880332409912320": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477881500641014784": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00014507887460352565,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477882810619057792": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477883905822689024": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477885318879776768": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477888995371973632": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477889545127785344": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477889884420069760": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477892083444444544": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "4477892122108399360": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "4477893152900351488": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.007730364336536599,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477894866582115584": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.010170782867159334,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477896657593902720": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477908580423122560": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.028851110169338407,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477908855301037824": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477908885355356544": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477909473776328576": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0014963582640260239,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477913115908624384": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.020885054261969627,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477958672616237952": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00011051844970938123,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477958947494143104": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477962800091830400": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0006499356667097751,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477964548131497216": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.01580330922759404,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477964724237232000": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477964823009402624": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477965235326324224": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 8.29328864193953e-05,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477965407125016192": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477970599752197376": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477977059383353984": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477979254103809536": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "4477979258406605440": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.6803520241616728,
+          "level_flag": true,
+          "orientation_unconstrained": true
+        },
+        "4477979258406606592": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.19717563419847844,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "4477979258406608256": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 1.155915320736584,
+          "level_flag": true,
+          "orientation_unconstrained": true
+        },
+        "4477979322823303424": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 2.1776972342169842,
+          "level_flag": true,
+          "orientation_unconstrained": true
+        },
+        "4477979327126092160": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.02572379274186382,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "4477979327126093312": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.08946281047465966,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "4477979327126093568": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0027574940655215926,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "4477979327126094976": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.08790427382663114,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "4477979636363732224": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00010287831565000256,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "4477979700780468992": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4477980083040344960": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "4477980460997464832": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4478272828008978432": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "4478272999807651328": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "4478272999807654912": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "4478272999807659008": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "4478273029859965568": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "4478273201658399232": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0026285140311322654,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "4478273201658677120": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 9.762997102562508,
+          "level_flag": true,
+          "orientation_unconstrained": true
+        },
+        "4478273205966098816": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "4478273205966106112": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.012881662260981554,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "4478273236018419584": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "4478273274685594240": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.296134765713199,
+          "level_flag": true,
+          "orientation_unconstrained": true
+        },
+        "4478273309045330176": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": true
+        },
+        "4478284544680128896": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00656469563729504,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4478285639888839040": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00026716280867929257,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4478285884709938432": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.004427125430501035,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4478286468825490176": {
+          "status": "exported",
+          "blend": true,
+          "contamination": 0.5814695829309735,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "4478288869704192640": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        }
+      },
+      "controls": {
+        "4477892083444444544": {
+          "reference": "4477857212612995072",
+          "comparison_groups": [
+            [
+              "4477889545127785344",
+              "4477889884420069760",
+              "4477894866582115584",
+              "4477896657593902720"
+            ],
+            [
+              "4477888995371973632",
+              "4477893152900351488",
+              "4477908580423122560",
+              "4477882810619057792",
+              "4477883905822689024"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "4477892122108399360",
+              "separation_arcsec": 25.030350896134976,
+              "g": 13.551717
+            }
+          ]
+        },
+        "4477856216181038336": {
+          "reference": "4477131431863966848",
+          "comparison_groups": [
+            [
+              "4477856211873586048",
+              "4477856250540223872",
+              "4477856521111228416",
+              "4477857212612995072"
+            ],
+            [
+              "4477857728009074560",
+              "4477880332409912320",
+              "4477860648587294464",
+              "4477881500641014784",
+              "4477855219748629120"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "4477856211873586048",
+              "separation_arcsec": 36.40993635241521,
+              "g": 11.293562
+            },
+            {
+              "star": "4477105215383163776",
+              "separation_arcsec": 37.984577792103025,
+              "g": 14.395745
+            },
+            {
+              "star": "4477105589032913920",
+              "separation_arcsec": 53.10470465676857,
+              "g": 14.628054
+            }
+          ]
+        },
+        "4477979327126092160": {
+          "reference": "4477970599752197376",
+          "comparison_groups": [
+            [
+              "4477965235326324224",
+              "4477965407125016192",
+              "4477977059383353984",
+              "4477964724237232000"
+            ],
+            [
+              "4477964823009402624",
+              "4477962800091830400",
+              "4477964548131497216",
+              "4477958947494143104",
+              "4477958672616237952"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "4477979636363732224",
+              "separation_arcsec": 40.592792763797625,
+              "g": 13.776679
+            },
+            {
+              "star": "4477980460997464832",
+              "separation_arcsec": 57.98320820605402,
+              "g": 14.142214
+            },
+            {
+              "star": "4477979327126093312",
+              "separation_arcsec": 30.56776305640832,
+              "g": 14.82953
+            },
+            {
+              "star": "4477979258406606592",
+              "separation_arcsec": 49.13110449649858,
+              "g": 15.381129
+            },
+            {
+              "star": "4477979327126094976",
+              "separation_arcsec": 29.45165727801951,
+              "g": 15.471368
+            },
+            {
+              "star": "4477980083040344960",
+              "separation_arcsec": 57.92531921594297,
+              "g": 16.037794
+            },
+            {
+              "star": "4477979327126093568",
+              "separation_arcsec": 14.853843001641566,
+              "g": 16.174883
+            },
+            {
+              "star": "4477979254103809536",
+              "separation_arcsec": 25.632234947510973,
+              "g": 16.357376
+            },
+            {
+              "star": "4477979258406605440",
+              "separation_arcsec": 53.719971391211864,
+              "g": 16.548061
+            },
+            {
+              "star": "4477979258406608256",
+              "separation_arcsec": 44.8940430807121,
+              "g": 16.61248
+            },
+            {
+              "star": "4477979700780468992",
+              "separation_arcsec": 57.71389024183809,
+              "g": 16.646431
+            },
+            {
+              "star": "4477979322823303424",
+              "separation_arcsec": 36.37341628559336,
+              "g": 16.714417
+            }
+          ]
+        },
+        "4478273205966098816": {
+          "reference": "4477913115908624384",
+          "comparison_groups": [
+            [
+              "4478284544680128896",
+              "4477909473776328576",
+              "4478286468825490176",
+              "4478285639888839040"
+            ],
+            [
+              "4478285884709938432",
+              "4477908580423122560",
+              "4477908855301037824",
+              "4478288869704192640",
+              "4477908885355356544"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "4478273201658399232",
+              "separation_arcsec": 16.641107774422256,
+              "g": 12.162498
+            },
+            {
+              "star": "4478273205966106112",
+              "separation_arcsec": 22.287049500729417,
+              "g": 14.774406
+            },
+            {
+              "star": "4478272999807659008",
+              "separation_arcsec": 38.61672729274884,
+              "g": 15.334291
+            },
+            {
+              "star": "4478273309045330176",
+              "separation_arcsec": 57.305795379654846,
+              "g": 16.219963
+            },
+            {
+              "star": "4478273029859965568",
+              "separation_arcsec": 50.33669416732101,
+              "g": 16.24596
+            },
+            {
+              "star": "4478272828008978432",
+              "separation_arcsec": 49.03958462777467,
+              "g": 16.30213
+            },
+            {
+              "star": "4478273201658677120",
+              "separation_arcsec": 16.547756382129126,
+              "g": 16.603611
+            },
+            {
+              "star": "4478273274685594240",
+              "separation_arcsec": 56.44288663853977,
+              "g": 16.784592
+            },
+            {
+              "star": "4478272999807651328",
+              "separation_arcsec": 55.23107219016438,
+              "g": 16.824785
+            },
+            {
+              "star": "4478273236018419584",
+              "separation_arcsec": 56.64638645745165,
+              "g": 16.914585
+            },
+            {
+              "star": "4478272999807654912",
+              "separation_arcsec": 46.00885083115878,
+              "g": 16.917109
+            }
+          ]
+        },
+        "4477859995751964416": {
+          "reference": "4477885318879776768",
+          "comparison_groups": [
+            [
+              "4477859823953252096",
+              "4477859755233754368",
+              "4477861473220691840",
+              "4477872056020190336"
+            ],
+            [
+              "4477871231390395136",
+              "4477859411636391168",
+              "4477859441688987520",
+              "4477871501957151616",
+              "4477874388175166208"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "4477859957086347520",
+              "separation_arcsec": 39.8594371432676,
+              "g": 13.445913
+            },
+            {
+              "star": "4477860030111699968",
+              "separation_arcsec": 32.479954407419164,
+              "g": 14.009703
+            },
+            {
+              "star": "4477859995751971328",
+              "separation_arcsec": 23.300836394882932,
+              "g": 16.262127
+            },
+            {
+              "star": "4477859927032477184",
+              "separation_arcsec": 40.242187834401086,
+              "g": 16.734222
+            },
+            {
+              "star": "4477871776836463616",
+              "separation_arcsec": 55.21909359629076,
+              "g": 16.88789
+            }
+          ]
+        }
+      },
+      "source_metadata": {
+        "images.csv": "bf333113d470c64f8a0daf074f37fc0c8214daef4742ab436498bde011b66779",
+        "gaia.csv": "92ba9eb091b4b0926f5d481d78caf859f8be055502227f2418c7090eb63c56af"
+      },
+      "raw_array_shapes": {
+        "relative": [
+          11906,
+          27836
+        ],
+        "raw_flux": [
+          12114,
+          2,
+          27836
+        ],
+        "xs": [
+          12114,
+          27836
+        ],
+        "ys": [
+          12114,
+          27836
+        ]
+      },
+      "source_image_rows": 11906,
+      "kept_image_rows": 11316,
+      "input_was_chronological": false
+    },
+    {
+      "field": "AXCen",
+      "run": "AXCen-2013-2019",
+      "status": "exported",
+      "file": "AXCen_AXCen-2013-2019_images.npz",
+      "candidate_stars": [
+        "5347203742029660416"
+      ],
+      "quality": {
+        "5341195460743131136": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0003123401114100912,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5341197006931395584": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5341197728485894144": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5341198003363800960": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00058905525175637,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347180858444797440": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.001206037854982355,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347198897306484224": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347199618861119360": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.005764042347748336,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347201096329872000": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347202367618262400": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347202706923675904": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347203604590682880": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0003823326093888758,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347203673310189696": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00013904327407802063,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347203707669910656": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.018486933412460035,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347203707669915136": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0007590818160656819,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347203742029659648": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.00030986232136689305,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347203742029660416": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.06765127252462778,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        },
+        "5347204119986804736": {
+          "status": "exported",
+          "blend": false,
+          "contamination": 0.0,
+          "level_flag": false,
+          "orientation_unconstrained": false
+        }
+      },
+      "controls": {
+        "5347203742029660416": {
+          "reference": "5347180858444797440",
+          "comparison_groups": [
+            [
+              "5347202367618262400",
+              "5347202706923675904",
+              "5341198003363800960",
+              "5341197728485894144"
+            ],
+            [
+              "5347199618861119360",
+              "5341197006931395584",
+              "5347201096329872000",
+              "5341195460743131136",
+              "5347198897306484224"
+            ]
+          ],
+          "neighbours": [
+            {
+              "star": "5347203742029659648",
+              "separation_arcsec": 13.128760244829202,
+              "g": 11.007302
+            },
+            {
+              "star": "5347203707669915136",
+              "separation_arcsec": 18.795618782586626,
+              "g": 13.268528
+            },
+            {
+              "star": "5347204119986804736",
+              "separation_arcsec": 49.63702359531486,
+              "g": 13.65418
+            },
+            {
+              "star": "5347203604590682880",
+              "separation_arcsec": 57.143307520336535,
+              "g": 14.253695
+            },
+            {
+              "star": "5347203673310189696",
+              "separation_arcsec": 46.43508985215178,
+              "g": 14.816648
+            },
+            {
+              "star": "5347203707669910656",
+              "separation_arcsec": 33.005282704023266,
+              "g": 15.113801
+            }
+          ]
+        }
+      },
+      "source_metadata": {
+        "images.csv": "4b001d7e0d1eb146f925b7e80bfe6fe54b6c8cb817ce2e89f678b2198026781f",
+        "gaia.csv": "9a7c7eeabf6627cfedd0de95979ab2907f941f6acd85b3ff52f718b23d7e2a46"
+      },
+      "raw_array_shapes": {
+        "relative": [
+          24336,
+          41020
+        ],
+        "raw_flux": [
+          29309,
+          2,
+          41020
+        ],
+        "xs": [
+          29309,
+          41020
+        ],
+        "ys": [
+          29309,
+          41020
+        ]
+      },
+      "source_image_rows": 24336,
+      "kept_image_rows": 22647,
+      "input_was_chronological": false
+    }
+  ],
+  "files": {
+    "CVAra_2020-2021_images.npz": "ee239abb4a675b17dc6973286cb082f8bf16b883b56d5f3de7395067ae06540d",
+    "AXCen_AXCen-2021-2022_images.npz": "1b4a16a4f5fadaab3a1cc18b6c95f25ad9cecfbe5e090e2b83de830396e52af3",
+    "GSHya_2019-2021_images.npz": "09b3354c601cafb598c853a41f7d6ef6e7638f257c8f3f6ddaae5481efa93e04",
+    "TXCar_txcar-2021-2022_images.npz": "c8cd8e50a6eb3739547710d0d948ca186607e610d97b4c7fe61cae3f310c9e8c",
+    "V3721Oph_2018-2019-2020_images.npz": "36d38f2ab981d05733b02dbf54b38d1db4f36766f19fa54cbe04f0acd73b99a6",
+    "AXCen_AXCen-2013-2019_images.npz": "b63d06463126c3e1b0895d24e5635be209d4ce64ce3d4646bc66ec51296316b4"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "star": "5913717315706856320",
+  "g_mean_catalogue": 15.224914,
+  "nominal_observed_passband": "V",
+  "absolute_V_zeropoint_calibrated": false,
+  "fresh_nights": 99,
+  "usable_exposures": 4978,
+  "observed_5_95_amplitude_V_mag_groups_AB": [
+    0.1222100681909965,
+    0.1178623857446852
+  ],
+  "local_full_data_period_days": 5.149079172480075,
+  "period_status": "approximate modulation; aliases/type not finalized; not required for variability claim",
+  "sine_amplitude_mag_full_data": 0.08812861825269176,
+  "training_A": {
+    "status": "measured",
+    "training_period": 5.143469945714405,
+    "training_power": 0.7834814052540746,
+    "heldout_r2": 0.472587971269803,
+    "heldout_correlation": 0.7743653486085817,
+    "training_amplitude_flux": 0.0948003519267232,
+    "heldout_amplitude_flux": 0.06510749284251893,
+    "training_nights": 49,
+    "validation_nights": 50
+  },
+  "training_B": {
+    "status": "measured",
+    "training_period": 5.143469945714405,
+    "training_power": 0.8015758417852944,
+    "heldout_r2": 0.4249417892803745,
+    "heldout_correlation": 0.7674220125334077,
+    "training_amplitude_flux": 0.09710404362572478,
+    "heldout_amplitude_flux": 0.0637601672749708,
+    "training_nights": 49,
+    "validation_nights": 50
+  },
+  "nightly_fwhm_rho": -0.0168831168831168,
+  "nightly_radius_rho": 0.0281632653061224,
+  "independent_comparison_group_correlation": 0.983351886209029,
+  "largest_control_LS_power_at_training_frequency": 0.03458361711093373,
+  "notes": "A/B share target aperture measurements. Frame checks and individual-neighbour curves provide attribution evidence. No claimed survey-wide false-discovery probability."
+}

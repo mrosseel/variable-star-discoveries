@@ -1,0 +1,89 @@
+[
+  {
+    "service": "VSX",
+    "field": "AXCen",
+    "status": "query_complete",
+    "rows": 630
+  },
+  {
+    "service": "VSX",
+    "field": "CVAra",
+    "status": "query_complete",
+    "rows": 0
+  },
+  {
+    "service": "VSX",
+    "field": "GSHya",
+    "status": "query_complete",
+    "rows": 0
+  },
+  {
+    "service": "VSX",
+    "field": "HVPav",
+    "status": "query_complete",
+    "rows": 0
+  },
+  {
+    "service": "VSX",
+    "field": "TXCar",
+    "status": "query_complete",
+    "rows": 2326
+  },
+  {
+    "service": "VSX",
+    "field": "V3721Oph",
+    "status": "query_complete",
+    "rows": 359
+  },
+  {
+    "service": "gaia_main",
+    "status": "query_complete",
+    "rows": 32
+  },
+  {
+    "service": "gaia_variability",
+    "status": "query_complete",
+    "rows": 0
+  },
+  {
+    "service": "SIMBAD",
+    "status": "query_complete",
+    "rows": 6
+  },
+  {
+    "service": "ASAS-SN published catalogue (catv2021)",
+    "field": "AXCen",
+    "status": "query_complete",
+    "rows": 34
+  },
+  {
+    "service": "ASAS-SN published catalogue (catv2021)",
+    "field": "CVAra",
+    "status": "query_complete",
+    "rows": 0
+  },
+  {
+    "service": "ASAS-SN published catalogue (catv2021)",
+    "field": "GSHya",
+    "status": "query_complete",
+    "rows": 0
+  },
+  {
+    "service": "ASAS-SN published catalogue (catv2021)",
+    "field": "HVPav",
+    "status": "query_complete",
+    "rows": 0
+  },
+  {
+    "service": "ASAS-SN published catalogue (catv2021)",
+    "field": "TXCar",
+    "status": "query_complete",
+    "rows": 127
+  },
+  {
+    "service": "ASAS-SN published catalogue (catv2021)",
+    "field": "V3721Oph",
+    "status": "query_complete",
+    "rows": 38
+  }
+]

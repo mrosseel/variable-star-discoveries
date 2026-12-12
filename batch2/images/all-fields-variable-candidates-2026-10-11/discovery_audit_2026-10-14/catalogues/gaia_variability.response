@@ -1,0 +1,34 @@
+#
+#   VizieR Astronomical Server vizier.cds.unistra.fr
+#    Date: 2026-10-14T19:56:45 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-10-14T19:56:45	  Query execution date
+#INFO	request=https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=I%2F358%2Fvarisum&Source=5347209411386993792%2C5347025513751305472%2C5347203742029660416%2C5913717315706856320%2C6271196274194439936%2C5338697851393153152%2C5338574328136835840%2C5338785228193367296%2C5338779661915232512%2C5338742690841117568%2C5338684863411723520%2C5338785365632194944%2C5338685722405223296%2C5338788732887067904%2C5338802511142805376%2C5338792890415688064%2C5338743927791689088%2C5338584223742285568%2C5338697576515423872%2C5338757018853318784%2C5338691391761919360%2C5338884871424414848%2C5338761623058270976%2C5338883565754285056%2C5338378443256889216%2C4477892083444444544%2C4477856216181038336%2C4477979327126092160%2C4478273205966098816%2C4477859995751964416%2C6471813642539036928%2C5338587827164839552&-out=Source%2CRA_ICRS%2CDE_ICRS&-out.max=unlimited	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_1358
+#Name: I/358
+#Title: Gaia DR3 Part 4. Variability (Gaia Collaboration, 2022)
+#INFO	ivoid=ivo://cds.vizier/i/358	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/358	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cites=bibcode:2022yCat.1358....0G	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/358	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.1358	    Dataset identifier that can be used for citation
+#INFO	publication_date=2023-12-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	I_358_varisum:
+#Name: I/358/varisum
+#Title: Information on where a source_id can be found in the different Variability tables and statistical parameters of time series, using only transits not rejected (11754237 sources) (vari_summary)
+#Column	Source	(I19)	Unique source identifier (SolID=375316653866487564) (source_id)	[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F15.11)	Right ascension (ICRS) at Ep=2016.0 (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)	Declination (ICRS) at Ep=2016.0 (dec)	[ucd=pos.eq.dec;meta.main]

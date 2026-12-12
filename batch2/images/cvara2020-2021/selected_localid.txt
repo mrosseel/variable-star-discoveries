@@ -1,0 +1,3 @@
+# resultdir: /home/mike/dev/amateur_astro/disks/data/josch/hugo/cvara2020-2021/, vastdir: forced photometry CVAra, vsx stars: 0, other stars: 1
+# our_name,local_id,ucac4_name,ucac4_force,minmax,min,max,var_type,period,period_err,epoch
+RMH-HMB-192,7402,UCAC4 146-212569,False,15.56-15.67,15.56,15.67,BY:,5.14848,0.001847,2458946.38094,Gaia DR3 5913717315706856320

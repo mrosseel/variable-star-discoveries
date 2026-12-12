@@ -1,0 +1,65 @@
+{
+  "scope": [
+    "HVPav/2019-2021",
+    "FUVir/2022",
+    "GSHya/2019-2021",
+    "AXCen/AXCen-2021-2022",
+    "AXCen/AXCen-2013-2019",
+    "TXCar/txcar-2021-2022",
+    "V3721Oph/2018-2019-2020",
+    "CVAra/2020-2021"
+  ],
+  "files": {
+    "HVPav/2019-2021": {
+      "path": "/work/varsearch/data/josch/hvpav-current/2019-2021_nights.pkl",
+      "size": 14632278,
+      "sha256": "a3e67e4b9b19fa230e6274b5b63e6cc07c293c331a405be49beec4c6504e52a7",
+      "origin": "current checked HVPav cache with its source manifest",
+      "origin_manifest_sha256": "8d15e5678b7d204e5deead8bc7532a8fb7c3d0b002b2791b968de4772a0e7166"
+    },
+    "FUVir/2022": {
+      "path": "/legacy/forced_v4_local/FUVir/2022_nights.pkl",
+      "size": 647132,
+      "sha256": "154415a17406369030dab4fc1743a5d5350f4edcc2fc08df923651d4d180ce98",
+      "origin": "saved Rigel forced_v4_local legacy curve cache"
+    },
+    "GSHya/2019-2021": {
+      "path": "/legacy/forced_v4_local/GSHya/2019-2021_nights.pkl",
+      "size": 6311004,
+      "sha256": "a7246cc00b1b2cea75b073a5b4e90ba62715482910963347999c76620c51847c",
+      "origin": "saved Rigel forced_v4_local legacy curve cache"
+    },
+    "AXCen/AXCen-2021-2022": {
+      "path": "/legacy/forced_v4_local/AXCen/AXCen-2021-2022_nights.pkl",
+      "size": 41350009,
+      "sha256": "70437b97801a5bc09d1d4c762a6cb70812e2dcf3fdc6ef916b5a1f77884135e2",
+      "origin": "saved Rigel forced_v4_local legacy curve cache"
+    },
+    "AXCen/AXCen-2013-2019": {
+      "path": "/legacy/forced_v4_local/AXCen/AXCen-2013-2019_nights.pkl",
+      "size": 112262533,
+      "sha256": "0447321405f66ea64755c191effba3ffe6d918f90a508ca02889dbc3505cb996",
+      "origin": "saved Rigel forced_v4_local legacy curve cache"
+    },
+    "TXCar/txcar-2021-2022": {
+      "path": "/legacy/forced_v4_local/TXCar/txcar-2021-2022_nights.pkl",
+      "size": 71460580,
+      "sha256": "8deee7b45049c203241dac362176310daa064656fd49aad6f029f448da1e2d21",
+      "origin": "saved Rigel forced_v4_local legacy curve cache"
+    },
+    "V3721Oph/2018-2019-2020": {
+      "path": "/legacy/forced_v4_local/V3721Oph/2018-2019-2020_nights.pkl",
+      "size": 46503957,
+      "sha256": "6de7c765443050999aadfa7557c50f1962518e8f3870b3ac42602907d974fe3e",
+      "origin": "saved Rigel forced_v4_local legacy curve cache"
+    },
+    "CVAra/2020-2021": {
+      "path": "/legacy/forced_v4_local/CVAra/2020-2021_nights.pkl",
+      "size": 23033408,
+      "sha256": "81f2be129dc78d8c48fb3c42d16f4cdee738e68934316eebfe8f14c4a68021ec",
+      "origin": "saved Rigel forced_v4_local legacy curve cache"
+    }
+  },
+  "inputs_are_originally_unmanifested": true,
+  "original_raw_and_image_directories_are_read_only": true
+}

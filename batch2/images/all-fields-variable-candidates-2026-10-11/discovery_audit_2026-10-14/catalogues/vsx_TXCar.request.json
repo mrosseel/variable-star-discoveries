@@ -1,0 +1,16 @@
+{
+  "url": "https://vsx.aavso.org/index.php",
+  "params": {
+    "view": "api.list",
+    "ra": 164.65458960389,
+    "dec": -58.96703444188,
+    "radius": 0.6037492240156628,
+    "format": "json"
+  },
+  "method": "GET",
+  "queried_at_utc": "2026-10-14T19:56:49.590976+00:00",
+  "http_status": 200,
+  "final_url": "https://vsx.aavso.org/index.php?view=api.list&ra=164.65458960389&dec=-58.96703444188&radius=0.6037492240156628&format=json",
+  "content_type": "application/json",
+  "sha256": "2a174913a76e4ac6ad382f0adda045cb4dd90fb8f3e9f00403175f05ab6c8a7e"
+}

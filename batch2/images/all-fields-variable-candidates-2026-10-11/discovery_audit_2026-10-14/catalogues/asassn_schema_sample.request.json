@@ -1,0 +1,15 @@
+{
+  "url": "https://tapvizier.cds.unistra.fr/TAPVizieR/tap/sync",
+  "params": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT TOP 1 * FROM \"II/366/catalog\""
+  },
+  "method": "POST",
+  "queried_at_utc": "2026-10-14T20:01:41.257634+00:00",
+  "http_status": 400,
+  "final_url": "https://tapvizier.cds.unistra.fr/TAPVizieR/tap/sync",
+  "content_type": "application/xml;charset=UTF-8",
+  "sha256": "f7e107cbc04463ca6735a846f4c4c76cf7b7f22b1a3b872bfb942a4270638770"
+}

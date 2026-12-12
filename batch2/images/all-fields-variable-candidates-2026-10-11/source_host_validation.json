@@ -1,0 +1,81 @@
+{
+  "status": "passed",
+  "exported": "2026-10-11T21:45:17.540544+00:00",
+  "validated_products": [
+    {
+      "path": "variables_allfields_2026-10-11/variables.csv",
+      "sha256": "b2dcedee409099a352a0c5cb34346480dfbd7eb802051fc418b9d913ead0b106"
+    },
+    {
+      "path": "variables_allfields_2026-10-11/prior_proposal_status.csv",
+      "sha256": "a318ff3d7b1b254fbdbea2c7a02be04116266429df75126f1229d247dc80ffc0"
+    },
+    {
+      "path": "variables_allfields_2026-10-11/unknown_confirmed.csv",
+      "sha256": "404d784ec5b1c9e732e49675a96b26ea9e4604c9b9a618d7293f5e29840ef7e2"
+    },
+    {
+      "path": "variables_allfields_2026-10-11/seeing_check.csv",
+      "sha256": "d333e844826563cae55585d639ea3ac4c13ab04e7fd751cb13b915a4e3b9da4b"
+    },
+    {
+      "path": "variables_allfields_2026-10-11/seeing_corrected_nights.pkl",
+      "sha256": "64a9fad28a7460a6b58febda04f93dfaaebded0cc1fa29bde74079f93550870f"
+    },
+    {
+      "path": "variables_allfields_2026-10-11/earlier_check.csv",
+      "sha256": "11bbfb70f09e91d1d65eddfff4c5ed2a05303859e80f8034d0b036e67a94f9cb"
+    },
+    {
+      "path": "variables_allfields_2026-10-11/review.csv",
+      "sha256": "f904db8fb3b79944ac2ab8f83b062ba195b11636a11d9b0b0bd9b5e1ee218bee"
+    },
+    {
+      "path": "variables_allfields_2026-10-11/all_fields_unknown_variables.html",
+      "sha256": "7a41f07db98f431cb21c1482c5d328e769f44eda0b68b017be884d4e53b7d59f"
+    }
+  ],
+  "files": {
+    "data/josch/variables_allfields_2026-10-11/AXCen_AXCen-2013-2019_gaia.csv": "9f13a1c10d7677d5f9360c22abaf1159c42c499d9a97edc57398887887973558",
+    "data/josch/variables_allfields_2026-10-11/AXCen_AXCen-2021-2022_gaia.csv": "c340411b0753a711ab3f247af6cd22ac8bbb9ed924f91204fdbadb5b9cc5ae17",
+    "data/josch/variables_allfields_2026-10-11/FUVir_2022_gaia.csv": "bc2b03613f7278689055e1335e022f5f5180b2b1b4020c9f3a9bc4c1c42017e5",
+    "data/josch/variables_allfields_2026-10-11/GSHya_2019-2021_gaia.csv": "ef6629fff6e7902c8f79e0757e19f4ad549f2107b1df12bcf8f0bd04b6b80157",
+    "data/josch/variables_allfields_2026-10-11/HVPav_2019-2021_gaia.csv": "d9cfac94be1d4044dbd971c58e4bc726092858941cab44e56d20d0580f3cc40c",
+    "data/josch/variables_allfields_2026-10-11/TXCar_txcar-2021-2022_gaia.csv": "6c8573702d9c7455a0a6b3dc7e2e539bc2d8774a4d5fd1bd74edafa2f94edc21",
+    "data/josch/variables_allfields_2026-10-11/V3721Oph_2018-2019-2020_gaia.csv": "8055ae987fe65aaada282fc8b1e743ba3efbc46566a9399cbc38092ee62cf40a",
+    "data/josch/variables_allfields_2026-10-11/AXCen_known.csv": "5e7d9ae234d6f289911b5b86f250afda047eaae71ee9a354590490f2b24b61b6",
+    "data/josch/variables_allfields_2026-10-11/FUVir_known.csv": "f90237f15ea5817c6b9a61cbc73e391bdf90be378f725c0802b172acf4fa696e",
+    "data/josch/variables_allfields_2026-10-11/GSHya_known.csv": "74e7f94cb29960be849cd35bdfc35118d1b91537f14a7727bbf0c3aa7ade8ca5",
+    "data/josch/variables_allfields_2026-10-11/HVPav_known.csv": "88fb156fd2323848d1dc994de138bdcaaadfb3deb14785aea8eea1bf0707865e",
+    "data/josch/variables_allfields_2026-10-11/TXCar_known.csv": "dae179500006c5007fbadfe6ede7fb138c7dd91808276c1f286459b94e677421",
+    "data/josch/variables_allfields_2026-10-11/V3721Oph_known.csv": "2adb19fda7707b5ee9b33f4619f9fd1564d383d5af475601aeace55ffcbffd66",
+    "data/josch/variables_allfields_2026-10-11/prior_review.csv": "3c61cf84d40e07d5574a3fac274579221bc4fffd51f594d6d83ce4ff654634b2",
+    "data/josch/variables_allfields_2026-10-11/CVAra_2020-2021_gaia.csv": "84ec9665830483f2ab171aba4c1e02fb777fd968509bcda96d045d80f7507536",
+    "data/josch/variables_allfields_2026-10-11/CVAra_known.csv": "99fb360646eb847ae737a875495dd13dc36ac736a78176978b232454ad89d6cc",
+    "data/josch/variables_allfields_2026-10-11/variables.csv": "b2dcedee409099a352a0c5cb34346480dfbd7eb802051fc418b9d913ead0b106",
+    "data/josch/variables_allfields_2026-10-11/variables.csv.manifest.json": "f2cca153d2d8d9164057524f608e33bed53df291f950cb8d19f8648e609c01b5",
+    "data/josch/variables_allfields_2026-10-11/prior_proposal_status.csv": "a318ff3d7b1b254fbdbea2c7a02be04116266429df75126f1229d247dc80ffc0",
+    "data/josch/variables_allfields_2026-10-11/prior_proposal_status.csv.manifest.json": "8f89fc2f22b713478f393664afeef500190323b45f897cc21692596a8e592dbd",
+    "data/josch/variables_allfields_2026-10-11/unknown_confirmed.csv": "404d784ec5b1c9e732e49675a96b26ea9e4604c9b9a618d7293f5e29840ef7e2",
+    "data/josch/variables_allfields_2026-10-11/unknown_confirmed.csv.manifest.json": "9183a68384ba66eb31c36beb920924806d4c3b704b10be593873f0355a93090f",
+    "data/josch/variables_allfields_2026-10-11/unknown_confirmed.png": "fc665b30aaf2b8771ee1ece102e7f9081b1e4d2a4853aeb7d7e3010dd0579135",
+    "data/josch/variables_allfields_2026-10-11/seeing_check.csv": "d333e844826563cae55585d639ea3ac4c13ab04e7fd751cb13b915a4e3b9da4b",
+    "data/josch/variables_allfields_2026-10-11/seeing_check.csv.manifest.json": "199ebaa656459ddbf0e6dc3145ac5098accc5b2d435c3d4d4c60cab3a609173e",
+    "data/josch/variables_allfields_2026-10-11/seeing_corrected_nights.pkl": "64a9fad28a7460a6b58febda04f93dfaaebded0cc1fa29bde74079f93550870f",
+    "data/josch/variables_allfields_2026-10-11/seeing_corrected_nights.pkl.manifest.json": "ff0aeae794694a5bfd9eae48ec8006d82f9c88b8fd072d5b23e58dee9f564101",
+    "data/josch/variables_allfields_2026-10-11/earlier_check.csv": "11bbfb70f09e91d1d65eddfff4c5ed2a05303859e80f8034d0b036e67a94f9cb",
+    "data/josch/variables_allfields_2026-10-11/earlier_check.csv.manifest.json": "d66625a41d383a258f766be73ac786ff5bc8788c650c7f8f1ded822bb22461cc",
+    "data/josch/variables_allfields_2026-10-11/all_fields_unknown_variables.html": "7a41f07db98f431cb21c1482c5d328e769f44eda0b68b017be884d4e53b7d59f",
+    "data/josch/variables_allfields_2026-10-11/review.csv": "f904db8fb3b79944ac2ab8f83b062ba195b11636a11d9b0b0bd9b5e1ee218bee",
+    "data/josch/variables_allfields_2026-10-11/review.csv.manifest.json": "f6812b4d0b83010c70a32ea9d91c0603f3204d34c8f6eaea9ebd3ad10310d731",
+    "data/josch/variables_allfields_2026-10-11/all_fields_unknown_variables.html.manifest.json": "88f3c3834ddf544ee2faec34839816c260d446a8da2492a886774c370c0a4eb2",
+    "data/josch/source_curve_receipt.json": "26f5c68ef40b09f44233e37a2f03bcae6b51b70aa004a06cc284b401eca8ae8e",
+    "data/josch/source_cache_receipt.json": "bbdce71c2eb241dad863b9fcbfff6ff37d299adc62acf056840f999748352bc2",
+    "run.log": "f42d6acba5069ca4f84b48fc514ce8d9788deb4df5dfc121258896c3080ab63c"
+  },
+  "source_arrays_and_images_in_export": false,
+  "legacy_curve_caches_have_hash_receipts_but_no_original_manifests": true,
+  "local_path_mappings": {
+    "run.log": "data/josch/variables_allfields_2026-10-11/rigel_run.log"
+  }
+}

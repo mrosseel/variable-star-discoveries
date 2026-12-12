@@ -1,0 +1,200 @@
+{
+  "AXCen_AXCen-2013-2019_5347203742029660416": {
+    "assessment": "hold",
+    "period_assessment": "Unresolved; the approximately 253-day peak mixes widely separated seasons.",
+    "reason": "Scatter exceeds the reference, but the curve has abrupt brightenings and season-dependent structure. The same star has strong seeing contamination in 2021–2022; that compromises the independent-run argument.",
+    "next_check": "Re-extract both runs with a neighbour model and aligned image-level seeing/position checks; inspect the abrupt brightenings on images."
+  },
+  "AXCen_AXCen-2021-2022_5347209411386993792": {
+    "assessment": "retain",
+    "period_assessment": "Approximately 21-day timescale; only 3.4 cycles, with changing amplitude.",
+    "reason": "Smooth repeated oscillations, 0.127-mag range versus 0.025 mag in the reference, and little radius or neighbour correlation. The signal survives removal of extremes and high-error nights.",
+    "next_check": "Extend the time coverage and validate the amplitude with independent comparison stars; keep the type unclassified."
+  },
+  "AXCen_AXCen-2021-2022_5347025513751305472": {
+    "assessment": "retain",
+    "period_assessment": "Approximately 18-day timescale; nonstationary amplitude and shape.",
+    "reason": "Repeated coherent changes across 168 days, well above the 0.014-mag reference range. The trimmed period remains near 18 days, and no strong nightly radius or neighbour dependence appears.",
+    "next_check": "Validate with additional comparisons and independent observing seasons; investigate semiregular behaviour without assigning SR solely from colour."
+  },
+  "AXCen_AXCen-2021-2022_5347203742029660416": {
+    "assessment": "reject_current_curve",
+    "period_assessment": "Rejected for this extraction; neither the old 127-day fold nor the boundary peak is reliable.",
+    "reason": "The applied correction increases the 5–95% range from 0.147 to 0.693 mag and introduces large early excursions. Corrected magnitude correlates with detector radius (Spearman 0.63). Image-level flux has seeing correlation 0.78 and a G=11.0 neighbour lies 13.1 arcsec away. This rejects the corrected curve as discovery evidence, not the star as intrinsically constant.",
+    "next_check": "Refit the bright neighbour and validate the nuisance correction on independent images before using either run for a variability claim."
+  },
+  "CVAra_2020-2021_5913717315706856320": {
+    "assessment": "retain",
+    "period_assessment": "Approximately 5.154 days; stable under trimming, with a clear sinusoidal fold.",
+    "reason": "A coherent folded modulation spans 93 nights over 213 days; range 0.114 mag versus 0.026 mag in the reference. Seeing, radius and neighbour checks show little correlation in the saved diagnostics.",
+    "next_check": "Resolve daily aliases and possible harmonic periods with original exposure times; check independent photometry before classification or submission."
+  },
+  "GSHya_2019-2021_6271196274194439936": {
+    "assessment": "hold",
+    "period_assessment": "Unresolved; the 3.29-day diagnostic fold is scattered.",
+    "reason": "Only 37 nights spanning 40 days despite the run label. Excess scatter exists, but adjacent measurements lack smooth coherence and the available fold is weak. A quiet reference alone does not establish intrinsic variability.",
+    "next_check": "Review original measurements and independent comparisons, then seek another season; do not promote a period from this short sample."
+  },
+  "HVPav_2019-2021_6471813642539036928": {
+    "assessment": "hold",
+    "period_assessment": "Approximately 26-day modulation is plausible; astrophysical origin remains under review.",
+    "reason": "The curve is smooth and much stronger than the reference, but it anticorrelates with the neighbour median (Spearman −0.54) and has moderate radius correlation (0.32). Almost all useful measurements occupy one 175-day season; four isolated earlier nights do not provide a second-season confirmation. The saved orientation check is unconstrained.",
+    "next_check": "Use independent local comparisons and image-level position/orientation tests; quantify the amplitude of the shared pattern before retaining this as a secure variable."
+  },
+  "TXCar_txcar-2021-2022_5338697851393153152": {
+    "assessment": "hold",
+    "period_assessment": "The approximately 381-day peak spans only 1.14 baseline cycles and is not an established period.",
+    "reason": "Broad season-end trends contribute heavily; the 0.133-mag target range is only about twice the reference range. Neighbour correlation is 0.35 and radius correlation −0.29, leaving a plausible calibration contribution.",
+    "next_check": "Resolve seeing/position effects and compare season-end trends with several nearby stars before claiming long-period variability."
+  },
+  "TXCar_txcar-2021-2022_5338574328136835840": {
+    "assessment": "hold",
+    "period_assessment": "No period: the 500-day search boundary exceeds the 124-day observing span.",
+    "reason": "A large smooth brightening occurs at the start, followed by lower-amplitude structure. The search treats this single trend as a long period. Its origin needs an image-level check, especially because multiple TX Car candidates show unusual behaviour at the beginning of the same season.",
+    "next_check": "Inspect the early images and local calibration, then obtain another season; retain the trend as an observation rather than a periodic-variable claim."
+  },
+  "TXCar_txcar-2021-2022_5338785228193367296": {
+    "assessment": "hold",
+    "period_assessment": "Unresolved: the best period changes from 64 to 381 days under trimming.",
+    "reason": "The first season is noisy and the second contains short excursions rather than a repeatable fold. Low periodogram power and sensitivity to removed points weaken the automated shortlist result.",
+    "next_check": "Check excursion images and seeing dependence; require independent photometry or repeated structure."
+  },
+  "TXCar_txcar-2021-2022_5338779661915232512": {
+    "assessment": "retain",
+    "period_assessment": "Variable timescale: seasonal peaks near 24 and 38 days; the 35-day combined fold is not a stable ephemeris.",
+    "reason": "Clear smooth oscillations recur in both seasons with weak detector-radius dependence. The signal survives trimming, although the seasonal shape and timescale differ and the reference also has non-negligible scatter.",
+    "next_check": "Complete image-level seeing checks and use independent local comparisons; describe the variability without a fixed period until more seasons are available."
+  },
+  "TXCar_txcar-2021-2022_5338742690841117568": {
+    "assessment": "retain",
+    "period_assessment": "Unresolved; seasonal peaks near 19 and 24 days do not establish the old 42-day period.",
+    "reason": "Substantial structured changes occur in both seasons and remain above the reference after trimming. Neighbour anticorrelation (−0.38) is a caution, so the apparent variability remains a follow-up candidate rather than a confirmed discovery.",
+    "next_check": "Model seeing and nearby sources and compare several independent control curves; investigate changing or multiple timescales."
+  },
+  "TXCar_txcar-2021-2022_5338684863411723520": {
+    "assessment": "retain",
+    "period_assessment": "Approximately 28–29-day timescale over 4.3 cycles in one season.",
+    "reason": "Repeated smooth rises and falls survive trimming, with little radius or neighbour correlation. The reference range is substantial (0.086 mag), so this remains a candidate requiring independent calibration.",
+    "next_check": "Check image-level seeing effects and additional comparisons; verify the modulation in another season."
+  },
+  "TXCar_txcar-2021-2022_5338785365632194944": {
+    "assessment": "hold",
+    "period_assessment": "A roughly 14-day signal recurs weakly, but its origin is unresolved.",
+    "reason": "The 0.115-mag range is close to the 0.086-mag reference range, and the fold remains noisy despite a stable peak under trimming. The nightly data do not yet separate this confidently from residual calibration and seeing effects.",
+    "next_check": "Use matched-colour independent references and image-level nuisance tests; seek confirmation of the weak modulation."
+  },
+  "TXCar_txcar-2021-2022_5338685722405223296": {
+    "assessment": "retain",
+    "period_assessment": "Unresolved; a broad 23–25-day peak is not a reliable ephemeris.",
+    "reason": "Several structured excursions exceed the 0.055-mag reference range and persist after trimming. Radius and neighbour correlations are small, but only one 124-day season is available and the modulation is irregular.",
+    "next_check": "Inspect the largest excursions and complete image-level checks; obtain an independent season before classification."
+  },
+  "TXCar_txcar-2021-2022_5338788732887067904": {
+    "assessment": "retain",
+    "period_assessment": "Changing timescale: approximately 26 days globally, with a roughly 39-day peak in the second season.",
+    "reason": "Smooth multi-night modulation occurs in both seasons, exceeds reference scatter and survives trimming. It is not a single phase-stable oscillator in these data.",
+    "next_check": "Verify with image-level seeing checks and independent comparisons; assess variable or multiple periods with longer coverage."
+  },
+  "TXCar_txcar-2021-2022_5338802511142805376": {
+    "assessment": "retain",
+    "period_assessment": "Approximately 26–28-day timescale; the combined best period is sensitive to extreme points.",
+    "reason": "Seasonal peaks remain near 26–27 days and repeated lower-amplitude modulation is visible in both seasons. One approximately 1.5-mag bright outlier is not representative and must not determine the discovery amplitude or period.",
+    "next_check": "Inspect the isolated bright outlier on images, then fit the ordinary modulation after justified quality cuts and seeing checks."
+  },
+  "TXCar_txcar-2021-2022_5338792890415688064": {
+    "assessment": "hold",
+    "period_assessment": "Unresolved; weak global peak and different trimmed period.",
+    "reason": "Predominantly point-to-point scatter with almost no adjacent coherence; seasonal periodogram power is low. Excess scatter is insufficient to distinguish intrinsic variability from underestimated errors.",
+    "next_check": "Reassess image errors, seeing and local calibration; require a reproducible signal in independent photometry."
+  },
+  "TXCar_txcar-2021-2022_5338743927791689088": {
+    "assessment": "hold",
+    "period_assessment": "Unresolved; the best peak moves from approximately 96 to 31 days under trimming.",
+    "reason": "A noisy curve with isolated excursions and some slow structure, but no convincing repeated fold. The reference itself spans 0.107 mag, and the largest changes need image inspection.",
+    "next_check": "Inspect extreme measurements and compare matched-colour neighbours after image-level nuisance tests."
+  },
+  "TXCar_txcar-2021-2022_5338584223742285568": {
+    "assessment": "retain",
+    "period_assessment": "Approximately 40–43-day timescale in both seasons and after trimming; phase stability remains unproven.",
+    "reason": "The raw curve is noisy, but a broad modulation is supported independently by both seasons. The 40-day peak survives removal of extremes and high-error nights. One low-S/N night and several excursions must be treated separately.",
+    "next_check": "Inspect poor measurements, validate seeing and blending, and estimate amplitude from quality-controlled flux rather than extreme magnitudes."
+  },
+  "TXCar_txcar-2021-2022_5338697576515423872": {
+    "assessment": "hold",
+    "period_assessment": "Unresolved; the best peak changes from approximately 9.3 to 2.0 days under trimming.",
+    "reason": "Only 13 first-season nights and a predominantly noisy second season; the apparent period is not robust. The largest range is concentrated in the sparse early sample.",
+    "next_check": "Review early-image quality and seeing dependence; obtain independent data before prioritizing this source."
+  },
+  "TXCar_txcar-2021-2022_5338757018853318784": {
+    "assessment": "hold",
+    "period_assessment": "Unresolved; very low periodogram power, changing peaks under trimming.",
+    "reason": "A large nominal range is dominated by scatter and isolated excursions rather than repeated structure. The typical nightly magnitude error is already about 0.077 mag, and the seasonal periodograms are weak.",
+    "next_check": "Inspect the largest excursions and reassess errors and blending; require independent evidence before retaining it as a discovery candidate."
+  },
+  "TXCar_txcar-2021-2022_5338691391761919360": {
+    "assessment": "hold",
+    "period_assessment": "No established long period: approximately 334 days covers only 1.3 baseline cycles.",
+    "reason": "The early second-season brightening heavily influences the long-period peak; other measurements show substantial scatter and three nights have flux S/N at most 3. Shared season-boundary behaviour in TX Car needs an instrumental check.",
+    "next_check": "Inspect the season-boundary images and controls; use original flux and image-level nuisance tests before interpreting the large range."
+  },
+  "TXCar_txcar-2021-2022_5338884871424414848": {
+    "assessment": "hold",
+    "period_assessment": "Rejected as a long-period estimate: approximately 400 days becomes 4.3 days after trimming.",
+    "reason": "Only seven early nights contrast with a 63-night later season; that imbalance and three low-S/N nights drive the apparent long timescale. The 0.315 radius and −0.379 neighbour correlations add instrumental concerns.",
+    "next_check": "Inspect sparse early frames, photometric errors and position changes; require independent evidence beyond the global range."
+  },
+  "TXCar_txcar-2021-2022_5338761623058270976": {
+    "assessment": "hold",
+    "period_assessment": "Unresolved; a weak 5.8-day peak does not survive trimming.",
+    "reason": "Mostly noisy single-season photometry, negligible adjacent coherence and one low-S/N excursion. The six later nights cannot establish repetition across seasons.",
+    "next_check": "Inspect excursions and image-level nuisance trends; seek a second well-sampled season."
+  },
+  "TXCar_txcar-2021-2022_5338883565754285056": {
+    "assessment": "reject_current_curve",
+    "period_assessment": "Rejected for this extraction; the approximately 134-day peak changes to 20 days under trimming.",
+    "reason": "42 of 134 nights have flux S/N at most 3. The apparent 5.025-mag range includes near-zero fluxes with enormous, nonlinear magnitude errors; the control reference also spans 0.350 mag. This photometry cannot support the displayed amplitude, period or a discovery claim.",
+    "next_check": "Re-extract on images with a neighbour model; retain low-S/N measurements and upper limits in flux space. The star itself is not declared constant."
+  },
+  "TXCar_txcar-2021-2022_5338378443256889216": {
+    "assessment": "hold",
+    "period_assessment": "Unresolved; a weak 22-day peak moves to 4.8 days under trimming.",
+    "reason": "Faint noisy source with only ten nights in the later season and no convincing shared fold. The later excursions do not establish a repeatable modulation, despite the large nominal range.",
+    "next_check": "Check measurement errors and blends and inspect the late excursions; require independent evidence."
+  },
+  "TXCar_txcar-2021-2022_5338587827164839552": {
+    "assessment": "retain",
+    "period_assessment": "Approximately 19-day timescale: seasonal peaks near 19.7 and 18.6 days; stable under trimming.",
+    "reason": "Repeated low-amplitude modulation is present in both seasons and the diagnostic period remains stable. Weak radius/neighbour dependence is encouraging, although the 0.057-mag reference range is substantial relative to the 0.090-mag target range.",
+    "next_check": "Validate with independent comparisons and image-level seeing checks before accepting the small modulation as intrinsic."
+  },
+  "V3721Oph_2018-2019-2020_4477892083444444544": {
+    "assessment": "retain",
+    "period_assessment": "Approximately 18–20-day timescale across seasons; not a precise phase-stable period.",
+    "reason": "Coherent rises and falls repeat in multiple seasons, well above the 0.017-mag reference range. The global peak survives trimming and detector-radius dependence is negligible.",
+    "next_check": "Complete image-level seeing checks and independent comparison photometry; assess changing period or amplitude."
+  },
+  "V3721Oph_2018-2019-2020_4477856216181038336": {
+    "assessment": "retain",
+    "period_assessment": "Approximately 26–28-day modulation repeated across seasons and stable under trimming.",
+    "reason": "Clear coherent multi-season oscillations and an organized phase fold survive trimming. Seasonal power at the global period remains strong; small radius and neighbour correlations support follow-up, although the selected reference is not especially quiet.",
+    "next_check": "Complete image-level checks and replace or supplement the noisy reference before final amplitude and type assessment."
+  },
+  "V3721Oph_2018-2019-2020_4477979327126092160": {
+    "assessment": "retain",
+    "period_assessment": "Approximately 2.187-day candidate period; daily aliases, including approximately 1.84 days, remain unresolved.",
+    "reason": "A clear fold survives trimming, with strong power in the 44-night early sample and consistency in ten later nights. The target range greatly exceeds the reference. Integer-night timestamps cannot identify the correct daily alias or rule out harmonic periods.",
+    "next_check": "Recover original exposure times, test daily aliases and doubled periods, and obtain independent photometry; complete image-level seeing checks."
+  },
+  "V3721Oph_2018-2019-2020_4478273205966098816": {
+    "assessment": "retain",
+    "period_assessment": "Approximately 4.69-day candidate period; similar seasonal peaks and a stable trimmed fold.",
+    "reason": "An organized modulation appears in multiple seasons; seasonal power remains strong and the period survives trimming. Radius and neighbour dependence are weak, and the 0.152-mag range exceeds the 0.044-mag reference range.",
+    "next_check": "Use original exposure times to resolve aliases/harmonics, and complete image-level seeing and independent-photometry checks before classification."
+  },
+  "V3721Oph_2018-2019-2020_4477859995751964416": {
+    "assessment": "hold",
+    "period_assessment": "Approximately 5.2-day modulation appears in the first two seasons but is absent at that period in the latest season.",
+    "reason": "The overall fold is noisy and the latest season has almost no power at the global period. A real changing modulation remains possible, but a stable periodic classification is unsupported. The saved log g of about 4.28 also contradicts assigning SR merely because the star is red.",
+    "next_check": "Investigate seasonal amplitude changes with original timestamps and independent comparisons; leave type unresolved and complete seeing checks."
+  }
+}
